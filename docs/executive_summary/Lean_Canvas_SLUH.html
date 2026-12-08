@@ -22,7 +22,7 @@
   .head .right { text-align: right; font-size: 11pt; color: var(--muted); line-height: 1.45; }
   .head .right b { color: var(--ink); }
 
-  .grid { margin-top: 5mm; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 66mm 63mm 36mm; }
+  .grid { margin-top: 5mm; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 75mm 55mm 35mm; }
   .b { padding: 0 4mm 2.4mm; border-left: 0.35mm dashed var(--line); position: relative; }
   .b.first { border-left-color: transparent; padding-left: 0; }
   .b.top2 { border-top: 0.35mm dashed var(--line); padding-top: 3mm; }
@@ -58,6 +58,7 @@
   .costs    { grid-column: 1 / 6; grid-row: 3; }
   .revenue  { grid-column: 6 / 11; grid-row: 3; }
 
+  .adv-list li { font-size: 11.2pt; line-height: 1.2; margin-bottom: 1.1mm; }  .adv h2 { margin-bottom: 2mm; }
   .src { position: absolute; left: 12mm; right: 12mm; bottom: 3.6mm; font-size: 8.2pt; color: var(--muted); }
 </style>
 </head>
@@ -100,8 +101,8 @@
       <h2><span class="no">8</span>Метрики</h2>
       <ul>
         <li>Активные пользователи</li>
-        <li>Маршруты до входа без помощи</li>
-        <li>Покрытие города, км²</li>
+        <li>Маршруты без помощи</li>
+        <li>Покрытие, км²</li>
         <li>Партнёры</li>
       </ul>
     </div>
@@ -114,10 +115,12 @@
 
     <div class="b adv">
       <h2><span class="no">9</span>Преимущество</h2>
-      <ul>
-        <li>Детальная карта Кокшетау с входами</li>
-        <li>Свой офлайн-маршрутизатор</li>
-        <li>Казахский язык</li>
+      <ul class="adv-list">
+        <li><b>Доступность:</b> бесплатно, на обычном смартфоне, без дорогих устройств</li>
+        <li><b>Без интернета:</b> карта города весит 2 МБ</li>
+        <li><b>До двери:</b> ведёт к нужному входу</li>
+        <li><b>Казахский язык</b>, русский и английский</li>
+        <li><b>Своя карта Кокшетау</b> с препятствиями</li>
       </ul>
     </div>
 
@@ -139,7 +142,6 @@
         <li>Близкие и помощники</li>
         <li>Плательщики: акиматы, вузы, ЦОНы</li>
       </ul>
-      <div class="note"><div class="t">Первые пользователи</div>Незрячие жители Кокшетау (≈850)</div>
     </div>
 
     <div class="b first bottom costs">
@@ -162,7 +164,7 @@
       </ul>
     </div>
   </div>
-  <div class="src">Источники: Минтруда РК («МК Казахстан», 05.11.2025) — ≈89 тыс. человек с инвалидностью по зрению; БНС РК — Кокшетау ≈196 тыс. жителей; ≈850 — расчёт.</div>
+  <div class="src">Источники: Минтруда РК («МК Казахстан», 05.11.2025) — ≈89 тыс. человек с инвалидностью по зрению; БНС РК — Кокшетау ≈196 тыс. жителей.</div>
 </section>
 </body>
 </html>

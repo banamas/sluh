@@ -8,7 +8,7 @@
   :root { --ink: #0B0F14; --ink2: #1E2630; --muted: #5A6675; --line: #C2C9D1; --accent: #FFC93C; --accent-d: #E0A800; --safe: #3DDC97; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
-  body { font-family: "Segoe UI", Roboto, Arial, sans-serif; font-size: 12.2pt; line-height: 1.28; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Segoe UI", Roboto, Arial, sans-serif; font-size: 11.8pt; line-height: 1.26; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .page { width: 297mm; height: 210mm; padding: 9mm 12mm 7mm; position: relative; overflow: hidden;
           background: radial-gradient(160mm 130mm at 55% 45%, #ffffff 0%, #f4f5f7 55%, #e6e8eb 100%); }
 
@@ -22,7 +22,7 @@
   .head .right { text-align: right; font-size: 11pt; color: var(--muted); line-height: 1.45; }
   .head .right b { color: var(--ink); }
 
-  .grid { margin-top: 5mm; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 75mm 55mm 35mm; }
+  .grid { margin-top: 5mm; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 78mm 58mm 29mm; }
   .b { padding: 0 4mm 2.4mm; border-left: 0.35mm dashed var(--line); position: relative; }
   .b.first { border-left-color: transparent; padding-left: 0; }
   .b.top2 { border-top: 0.35mm dashed var(--line); padding-top: 3mm; }
@@ -40,7 +40,7 @@
   .note { margin-top: 2.6mm; }
   .note .t { color: var(--accent-d); font-weight: 700; font-size: 10.4pt; text-transform: uppercase; letter-spacing: .5pt; }
 
-  .big { font-family: "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-size: 16.5pt; line-height: 1.26; margin: 1mm 0 4mm; }
+  .big { font-family: "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-size: 16pt; line-height: 1.26; margin: 1mm 0 4mm; }
   .hl { background: linear-gradient(transparent 58%, rgba(255,201,60,.8) 58%); font-weight: 400; font-family: "Segoe UI", sans-serif; padding: 0 .5mm; }
   .tag { display: inline-block; border-bottom: 1.2mm solid var(--accent); font-weight: 700; font-size: 13pt; padding-bottom: .6mm; white-space: nowrap; }
 
@@ -69,7 +69,7 @@
       <h1>Lean <span class="thin">Canvas</span></h1>
       <div class="brandline">
         <svg viewBox="0 0 120 120"><rect x="2" y="2" width="116" height="116" rx="28" fill="#FFC93C"/><rect x="22" y="44" width="18" height="32" rx="9" fill="#0B0F14"/><rect x="51" y="22" width="18" height="76" rx="9" fill="#0B0F14"/><rect x="80" y="36" width="18" height="48" rx="9" fill="#0B0F14" opacity=".8"/></svg>
-        <span><b>SLUH</b> · голосовая навигация для незрячих и слабовидящих</span>
+        <span><b>SLUH</b> · система голосовой пешеходной навигации для незрячих и слабовидящих</span>
       </div>
     </div>
     <div class="right">Автор: <b>Бексеитов Алимхан</b><br>Пилот: <b>Кокшетау</b> · 2026</div>
@@ -79,10 +79,10 @@
     <div class="b first problem">
       <h2><span class="no">1</span>Проблема</h2>
       <ul>
-        <li>Карты не учитывают препятствия</li>
-        <li>Подсказки рассчитаны на зрячих — нужную дверь не найти</li>
-        <li>Незрячие ходят лишь знакомыми маршрутами</li>
-        <li>В опасной ситуации близкие не знают, где человек</li>
+        <li>Карты не учитывают препятствия на пешеходных маршрутах</li>
+        <li>Подсказки ориентированы на зрячих; вход не определяется</li>
+        <li>Мобильность ограничена заученными маршрутами</li>
+        <li>Близкие не информируются в экстренной ситуации</li>
       </ul>
       <div class="note"><div class="t">Альтернативы</div>Google Maps, 2ГИС, Be My Eyes, сопровождающий</div>
     </div>
@@ -90,10 +90,10 @@
     <div class="b solution">
       <h2><span class="no">4</span>Решение</h2>
       <ul>
-        <li>Голосовые команды офлайн</li>
-        <li>Маршрут в обход препятствий</li>
-        <li>Подвод к нужному входу</li>
-        <li>SOS для близких</li>
+        <li>Голосовое управление в автономном режиме</li>
+        <li>Маршрутизация с обходом препятствий</li>
+        <li>Сопровождение до конкретного входа</li>
+        <li>Экстренный сигнал доверенным лицам</li>
       </ul>
     </div>
 
@@ -101,55 +101,55 @@
       <h2><span class="no">8</span>Метрики</h2>
       <ul>
         <li>Активные пользователи</li>
-        <li>Маршруты без помощи</li>
+        <li>Доля самостоятельных маршрутов</li>
         <li>Покрытие, км²</li>
-        <li>Партнёры</li>
+        <li>Число партнёров</li>
       </ul>
     </div>
 
     <div class="b uvp">
       <h2><span class="no">3</span>Ценность</h2>
-      <div class="big">Голосовой навигатор, который ведёт незрячего человека <span class="hl">в обход препятствий до конкретной двери</span> — даже без интернета</div>
+      <div class="big">Голосовая навигация, обеспечивающая <span class="hl">самостоятельное передвижение до конкретного входа</span> с обходом препятствий, в том числе без интернета</div>
       <div class="tag">До двери,</div><br><div class="tag" style="margin-top:1.6mm">а не до адреса</div>
     </div>
 
     <div class="b adv">
       <h2><span class="no">9</span>Преимущество</h2>
       <ul class="adv-list">
-        <li><b>Доступность:</b> бесплатно, на обычном смартфоне, без дорогих устройств</li>
-        <li><b>Без интернета:</b> карта города весит 2 МБ</li>
-        <li><b>До двери:</b> ведёт к нужному входу</li>
-        <li><b>Казахский язык</b>, русский и английский</li>
-        <li><b>Своя карта Кокшетау</b> с препятствиями</li>
+        <li><b>Доступность:</b> бесплатно, без специального оборудования</li>
+        <li><b>Автономность:</b> офлайн-карта 2 МБ</li>
+        <li><b>Точность:</b> до входа в здание</li>
+        <li><b>Трёхъязычие:</b> казахский, русский, английский</li>
+        <li><b>Собственная карта</b> Кокшетау</li>
       </ul>
     </div>
 
     <div class="b top2 channels">
       <h2><span class="no">5</span>Каналы</h2>
       <ul>
-        <li>Общества незрячих</li>
+        <li>Объединения незрячих</li>
         <li>Акиматы</li>
-        <li>Соцсети и СМИ</li>
+        <li>Социальные сети и СМИ</li>
       </ul>
     </div>
 
     <div class="b segments">
       <h2><span class="no">2</span>Клиенты</h2>
       <div class="num">≈89 тыс.</div>
-      <div class="numl">незрячих и слабовидящих в Казахстане</div>
+      <div class="numl">лиц с инвалидностью по зрению в РК</div>
       <ul style="margin-top:3mm">
-        <li>Пожилые люди</li>
-        <li>Близкие и помощники</li>
-        <li>Плательщики: акиматы, вузы, ЦОНы</li>
+        <li>Лица пожилого возраста</li>
+        <li>Родственники и доверенные лица</li>
+        <li>Институциональные заказчики</li>
       </ul>
     </div>
 
     <div class="b first bottom costs">
-      <h2><span class="no">7</span>Расходы</h2>
+      <h2><span class="no">7</span>Издержки</h2>
       <ul class="cols2">
-        <li>Сервер и база данных</li>
+        <li>Серверная инфраструктура</li>
         <li>BLE-маячки и монтаж</li>
-        <li>Проверка карты на местности</li>
+        <li>Верификация карты</li>
         <li>Полевые испытания</li>
       </ul>
     </div>
@@ -157,14 +157,14 @@
     <div class="b bottom revenue">
       <h2><span class="no">6</span>Доходы</h2>
       <ul class="cols2">
-        <li>Пользователям бесплатно</li>
-        <li>Акиматы: аудит доступности</li>
-        <li>Организации: маячки у входов</li>
-        <li>Гранты и фонды</li>
+        <li>Бесплатный доступ</li>
+        <li>Аудит доступности среды</li>
+        <li>Маячки для организаций</li>
+        <li>Грантовое финансирование</li>
       </ul>
     </div>
   </div>
-  <div class="src">Источники: Минтруда РК («МК Казахстан», 05.11.2025) — ≈89 тыс. человек с инвалидностью по зрению; БНС РК — Кокшетау ≈196 тыс. жителей.</div>
+  <div class="src">Источник: Министерство труда и социальной защиты населения РК (по данным «МК Казахстан», 05.11.2025) — ≈89 тыс. лиц с инвалидностью по зрению.</div>
 </section>
 </body>
 </html>

@@ -26,6 +26,9 @@ class Settings(BaseSettings):
 
     # Demo accounts are created by the seed script only when SEED_DEMO_ACCOUNTS=true.
     seed_demo_accounts: bool = True
+    # Public demo stand: POST /auth/demo signs in as a seeded demo account without a password.
+    # Never enable on a server with real users.
+    demo_open_access: bool = False
     demo_password: str = "SluhDemo2026!"
 
     # AI vision. Provider order is tried left to right; "demo" is always the last resort

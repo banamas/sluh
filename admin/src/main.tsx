@@ -13,7 +13,7 @@ import { Stats } from './pages/Stats';
 import './styles.css';
 
 function Login() {
-  const { login, register } = useAuth();
+  const { login, register, demoLogin } = useAuth();
   const invite = new URLSearchParams(window.location.search).get('invite');
   const [mode, setMode] = useState<'login' | 'register'>(invite ? 'register' : 'login');
   const [email, setEmail] = useState('');
@@ -81,8 +81,16 @@ function Login() {
           <button className="primary" type="submit">
             {reg ? 'Зарегистрироваться' : 'Войти'}
           </button>
+          <div className="row">
+            <button type="button" onClick={() => demoLogin('ADMIN').catch((er) => setErr(er.message))}>
+              Демо: администратор
+            </button>
+            <button type="button" onClick={() => demoLogin('CAREGIVER').catch((er) => setErr(er.message))}>
+              Демо: помощник
+            </button>
+          </div>
           <div className="muted" style={{ fontSize: 13 }}>
-            Демо: admin@demo.sluh.kz или caregiver@demo.sluh.kz (пароль из DEMO_PASSWORD). API: {API_URL}
+            Демо без пароля работает, если на сервере включён DEMO_OPEN_ACCESS. API: {API_URL}
           </div>
         </form>
       </div>
@@ -129,7 +137,8 @@ function Users() {
 }
 
 function Shell() {
-  const { me, loading, logout } = useAuth();
+  const { me, loading, logout, demoLogin } = useAuth();
+  const isDemo = !!me?.email?.endsWith('@demo.sluh.kz');
   if (loading) return <div className="main">Загрузка…</div>;
   if (!me) return <Login />;
   const admin = me.role === 'ADMIN';
@@ -149,6 +158,11 @@ function Shell() {
           <span className="spacer" />
           <div className="cg-user">
             <span className="name">{me.full_name}</span>
+            {isDemo ? (
+              <button className="cg-btn small ghost" onClick={() => demoLogin('ADMIN').catch(() => undefined)}>
+                Открыть админ-панель
+              </button>
+            ) : null}
             <button className="cg-btn small ghost" onClick={logout}>
               <Icon name="logout" size={18} /> Выйти
             </button>
@@ -200,6 +214,7 @@ function Shell() {
         <div className="muted" style={{ fontSize: 13 }}>
           {me.full_name}
         </div>
+        {isDemo ? <button onClick={() => demoLogin('CAREGIVER').catch(() => undefined)}>Открыть как помощник</button> : null}
         <button onClick={logout}>Выйти</button>
       </nav>
       <main className="main">

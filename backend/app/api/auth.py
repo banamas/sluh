@@ -3,9 +3,11 @@ import time
 from collections import defaultdict, deque
 
 from fastapi import APIRouter, Depends, Request
+from pydantic import BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.core.config import get_settings
 from app.core.errors import AppError
 from app.core.security import create_access_token, hash_password, verify_password
 from app.db.session import get_db
@@ -61,6 +63,27 @@ def _fail(key: str) -> None:
 def reset_login_limits() -> None:
     with _lock:
         _failures.clear()
+
+
+DEMO_EMAILS = {"ADMIN": "admin@demo.sluh.kz", "CAREGIVER": "caregiver@demo.sluh.kz", "USER": "user@demo.sluh.kz"}
+
+
+class DemoIn(BaseModel):
+    role: str = "ADMIN"
+
+
+@router.post("/demo", response_model=TokenOut)
+def demo_login(body: DemoIn, db: Session = Depends(get_db)) -> TokenOut:
+    """Password-less sign-in to a seeded demo account. Only when DEMO_OPEN_ACCESS=true."""
+    if not get_settings().demo_open_access:
+        raise AppError(404, "demo_disabled", "Демо-вход без пароля выключен на этом сервере.")
+    email = DEMO_EMAILS.get(body.role.upper())
+    if not email:
+        raise AppError(422, "bad_role", "Роль должна быть ADMIN, CAREGIVER или USER.")
+    user = db.scalar(select(User).where(func.lower(User.email) == email, User.is_demo.is_(True)))
+    if not user or not user.is_active:
+        raise AppError(404, "demo_missing", "Демо-аккаунт не создан (SEED_DEMO_ACCOUNTS=false?).")
+    return _token(user)
 
 
 @router.post("/login", response_model=TokenOut)

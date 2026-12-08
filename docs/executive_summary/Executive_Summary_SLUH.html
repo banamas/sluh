@@ -5,53 +5,44 @@
 <title>SLUH — Executive Summary</title>
 <style>
   @page { size: A4; margin: 0; }
-  :root { --navy: #16304f; --ink: #15191e; --muted: #4a5462; --amber: #e3a21a; --line: #cfd6df; --soft: #f1f4f8; }
+  :root { --navy: #16304f; --ink: #111418; --muted: #3f4855; --amber: #e3a21a; --line: #c9d1db; --soft: #eef2f7; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
-  body { font-family: Cambria, "Times New Roman", serif; font-size: 11.6pt; line-height: 1.34; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .page { width: 210mm; height: 297mm; padding: 0 16mm 12mm; position: relative; overflow: hidden; break-after: page; }
+  body { font-family: Cambria, "Times New Roman", serif; font-size: 13.6pt; line-height: 1.3; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 0 14mm 11mm; position: relative; overflow: hidden; break-after: page; }
   .page:last-child { break-after: auto; }
 
-  .hero { margin: 0 -16mm; padding: 8mm 16mm 5.5mm; background: var(--navy); color: #fff; position: relative; }
+  .hero { margin: 0 -14mm; padding: 7mm 14mm 5mm; background: var(--navy); color: #fff; position: relative; }
   .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2mm; height: 2mm; background: var(--amber); }
-  .kicker { font-family: "Segoe UI", Calibri, sans-serif; font-size: 9pt; letter-spacing: 2pt; text-transform: uppercase; color: #cbd8e8; }
-  .hero h1 { font-family: "Segoe UI", Calibri, sans-serif; font-weight: 700; font-size: 26pt; margin: 1mm 0 0; line-height: 1; }
+  .kicker { font-family: "Segoe UI", Calibri, sans-serif; font-size: 10pt; letter-spacing: 1.6pt; text-transform: uppercase; color: #cbd8e8; }
+  .hero h1 { font-family: "Segoe UI", Calibri, sans-serif; font-weight: 700; font-size: 30pt; margin: 0.6mm 0 0; line-height: 1; }
   .hero h1 span { color: var(--amber); }
-  .hero .tag { font-size: 12pt; font-style: italic; margin-top: 1.6mm; color: #eef3f9; }
-  .meta { margin-top: 2.6mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 9.6pt; color: #cbd8e8; }
+  .hero .tag { font-size: 13.5pt; font-style: italic; margin-top: 1.4mm; color: #eef3f9; }
+  .meta { margin-top: 2mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 11pt; color: #cbd8e8; }
   .meta b { color: #fff; font-weight: 600; }
 
-  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin: 5.5mm 0 0; }
-  .stat { background: var(--soft); border-top: 0.9mm solid var(--navy); padding: 2mm 3mm; }
-  .stat .n { font-family: "Segoe UI", Calibri, sans-serif; font-weight: 700; font-size: 17pt; color: var(--navy); line-height: 1.05; }
-  .stat .l { font-family: "Segoe UI", Calibri, sans-serif; font-size: 9.2pt; color: var(--muted); line-height: 1.25; margin-top: 0.6mm; }
-
-  h2 { font-family: "Segoe UI", Calibri, sans-serif; font-size: 12.4pt; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 0.7pt; margin: 3.6mm 0 1.4mm; padding-bottom: 0.8mm; border-bottom: 0.35mm solid var(--line); }
+  h2 { font-family: "Segoe UI", Calibri, sans-serif; font-size: 14.5pt; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 0.5pt; margin: 4mm 0 1.4mm; padding-bottom: 0.8mm; border-bottom: 0.4mm solid var(--line); }
   h2 .no { color: var(--amber); margin-right: 2mm; }
-  p { margin: 0 0 1.5mm; }
-  ul { margin: 0 0 1.4mm; padding: 0; list-style: none; }
-  li { position: relative; padding-left: 4.6mm; margin: 0 0 1mm; }
-  li::before { content: ""; position: absolute; left: 0.6mm; top: 2.1mm; width: 1.7mm; height: 1.7mm; background: var(--amber); }
+  p { margin: 0 0 1.4mm; }
+  ul { margin: 0 0 1mm; padding: 0; list-style: none; }
+  li { position: relative; padding-left: 5mm; margin: 0 0 1mm; }
+  li::before { content: ""; position: absolute; left: 0.6mm; top: 2.4mm; width: 2mm; height: 2mm; background: var(--amber); }
   b { color: var(--navy); }
 
-  table { width: 100%; border-collapse: collapse; margin: 1mm 0 1.4mm; font-size: 11pt; }
-  th { font-family: "Segoe UI", Calibri, sans-serif; font-size: 9.6pt; text-transform: uppercase; letter-spacing: 0.5pt; text-align: left; color: #fff; background: var(--navy); padding: 1.3mm 2.6mm; }
-  td { padding: 1.3mm 2.6mm; border-bottom: 0.35mm solid var(--line); vertical-align: top; }
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 1mm; }
+  th { font-family: "Segoe UI", Calibri, sans-serif; font-size: 11pt; text-transform: uppercase; text-align: left; color: #fff; background: var(--navy); padding: 1.2mm 2.6mm; }
+  td { padding: 1.2mm 2.6mm; border-bottom: 0.4mm solid var(--line); vertical-align: top; }
   tr:nth-child(even) td { background: var(--soft); }
-  td:first-child { width: 31%; font-weight: 700; color: var(--navy); }
+  td:first-child { width: 30%; font-weight: 700; color: var(--navy); }
 
-  .note { color: var(--muted); font-style: italic; }
-  .callout { background: var(--soft); border-left: 1.1mm solid var(--amber); padding: 2mm 3.4mm; margin: 1.4mm 0; }
-  .callout p { margin: 0; }
+  .callout { background: var(--soft); border-left: 1.2mm solid var(--amber); padding: 1.8mm 3.2mm; margin: 1.4mm 0 0; }
 
-  .links { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 2.6mm; margin-top: 2.4mm; }
-  .links div { border: 0.35mm solid var(--line); padding: 1.8mm 2.6mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 9.2pt; line-height: 1.3; }
-  .links .k { font-size: 7.8pt; letter-spacing: 1pt; text-transform: uppercase; color: var(--muted); display: block; }
-  .links a { color: var(--navy); text-decoration: none; white-space: nowrap; font-weight: 700; }
+  .links { margin-top: 2mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 11.5pt; line-height: 1.5; }
+  .links a { color: var(--navy); font-weight: 700; text-decoration: none; }
 
-  .src { position: absolute; left: 16mm; right: 16mm; bottom: 9mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 8.2pt; line-height: 1.35; color: var(--muted); border-top: 0.35mm solid var(--line); padding-top: 1.4mm; }
+  .src { position: absolute; left: 14mm; right: 14mm; bottom: 8mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 9pt; line-height: 1.3; color: var(--muted); border-top: 0.4mm solid var(--line); padding-top: 1.3mm; }
   .src p { margin: 0; }
-  .folio { position: absolute; right: 16mm; bottom: 4.5mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 8pt; color: var(--muted); letter-spacing: 1pt; }
+  .folio { position: absolute; right: 14mm; bottom: 3.6mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 9pt; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -60,89 +51,80 @@
   <header class="hero">
     <div class="kicker">Executive Summary · Inclusion &amp; Accessibility</div>
     <h1>SLUH<span>.</span></h1>
-    <div class="tag">Sound-based Local Urban Help — голосовая пешеходная навигация для незрячих и слабовидящих</div>
-    <div class="meta">Автор: <b>Бексеитов Алимхан</b> &nbsp;·&nbsp; Пилот: <b>Кокшетау</b> &nbsp;·&nbsp; Стадия: <b>рабочий прототип (MVP)</b> &nbsp;·&nbsp; Декабрь 2026</div>
+    <div class="tag">Голосовая пешеходная навигация для незрячих и слабовидящих</div>
+    <div class="meta">Автор: <b>Бексеитов Алимхан</b> · Пилот: <b>Кокшетау</b> · Стадия: <b>MVP</b> · 2026</div>
   </header>
 
-  <div class="stats">
-    <div class="stat"><div class="n">≈89 тыс.</div><div class="l">человек с инвалидностью по зрению в Казахстане [1]</div></div>
-    <div class="stat"><div class="n">171,9 км</div><div class="l">пешеходной сети в пилотной зоне Кокшетау (4 км²)</div></div>
-    <div class="stat"><div class="n">3 языка</div><div class="l">голосовое управление офлайн: казахский, русский, английский</div></div>
-  </div>
-
   <h2><span class="no">01</span>О проекте</h2>
-  <p>SLUH — мобильная система вспомогательной пешеходной навигации для незрячих и слабовидящих людей. Пользователь формулирует цель голосом («Отведи меня в университет»), а система прокладывает маршрут в обход известных препятствий, сопровождает движение речевыми и вибрационными подсказками и выводит к конкретному входу в здание. При необходимости сигнал SOS передаётся доверенному лицу.</p>
-  <p class="note">SLUH дополняет, но не заменяет белую трость, собаку-проводника и навыки ориентирования.</p>
+  <p>SLUH (Sound-based Local Urban Help) — мобильное приложение вспомогательной навигации для незрячих людей. Пользователь говорит «Отведи меня в университет», а приложение строит маршрут в обход препятствий, ведёт голосом и вибрацией и выводит к нужному входу. При опасности SOS уходит доверенному лицу.</p>
 
   <h2><span class="no">02</span>Проблема</h2>
-  <p>В Казахстане около 89 тыс. человек с инвалидностью по зрению [1]. Массовые карты оптимизируют длину пути, не учитывают препятствия и нерегулируемые переходы, а их инструкции рассчитаны на зрячих и не помогают найти дверь ЦОНа, поликлиники или учебного корпуса. Поэтому мобильность незрячих ограничена заученными маршрутами или требует сопровождения.</p>
+  <p>В Казахстане около <b>89 тыс.</b> человек с инвалидностью по зрению [1]. Обычные карты не знают о препятствиях и входах, а их подсказки рассчитаны на зрячих. Поэтому незрячие ходят только знакомыми путями или с сопровождающим.</p>
 
   <h2><span class="no">03</span>Решение</h2>
   <ul>
-    <li><b>Голосовой интерфейс:</b> команды на трёх языках распознаются на устройстве, без интернета.</li>
-    <li><b>Безопасный маршрут:</b> учёт препятствий, переходов и светофоров; если безопасный путь длиннее, система сообщает разницу в метрах.</li>
-    <li><b>«Последние метры»:</b> подведение к выбранному входу, уточнение по BLE-маячкам у дверей.</li>
-    <li><b>SOS и кабинет помощника:</b> координаты, направление и заряд батареи передаются близким — только с согласия пользователя.</li>
-    <li><b>Автономность:</b> офлайн-пакет зоны 2 МБ, поддержка TalkBack и VoiceOver.</li>
+    <li><b>Голос:</b> команды на казахском, русском и английском, без интернета.</li>
+    <li><b>Безопасный маршрут:</b> обход препятствий, учёт переходов и светофоров.</li>
+    <li><b>До двери:</b> подвод к конкретному входу, BLE-маячки.</li>
+    <li><b>SOS и помощник:</b> близкие видят положение — с согласия пользователя.</li>
+    <li><b>Офлайн:</b> пакет зоны 2 МБ, TalkBack и VoiceOver.</li>
   </ul>
 
   <h2><span class="no">04</span>Рынок</h2>
   <ul>
-    <li><b>Совокупный рынок:</b> ≈89 тыс. человек с инвалидностью по зрению в РК [1], а также слабовидящие без инвалидности и пожилые люди; в мире — не менее 2,2 млрд человек с нарушениями зрения [2].</li>
-    <li><b>Пилотный рынок:</b> Кокшетау, ≈196,4 тыс. жителей [3] — порядка 850 человек с инвалидностью по зрению (расчёт по средней доле в стране).</li>
-    <li><b>Цель первого года:</b> 50 активных пользователей и одна партнёрская организация.</li>
+    <li><b>Казахстан:</b> ≈89 тыс. человек с инвалидностью по зрению [1]; в мире — 2,2 млрд с нарушениями зрения [2].</li>
+    <li><b>Пилот — Кокшетау:</b> ≈196 тыс. жителей [3], около 850 незрячих (расчёт).</li>
+    <li><b>Цель первого года:</b> 50 активных пользователей, 1 партнёр.</li>
   </ul>
 
-  <div class="src"><p>[1] Минтруда РК, по данным «МК Казахстан», 05.11.2025 · [2] ВОЗ, Blindness and vision impairment · [3] Бюро национальной статистики РК, 01.01.2025. Полные ссылки — на с. 2.</p></div>
-  <div class="folio">SLUH · 1 / 2</div>
-</section>
-
-<section class="page" style="padding-top: 11mm;">
-  <h2 style="margin-top:0"><span class="no">05</span>Конкуренты</h2>
+  <h2><span class="no">05</span>Конкуренты</h2>
   <table>
     <tr><th>Альтернатива</th><th>Ограничение</th></tr>
-    <tr><td>Google Maps, 2ГИС</td><td>Кратчайший путь, нет данных о препятствиях и входах.</td></tr>
-    <tr><td>BlindSquare, Lazarillo</td><td>Озвучивают окружение, но не выводят к двери; данных по Кокшетау нет.</td></tr>
-    <tr><td>Be My Eyes</td><td>Нужен интернет и свободный волонтёр; не ведёт по маршруту.</td></tr>
-    <tr><td>Сопровождающий</td><td>Мобильность зависит от времени другого человека.</td></tr>
+    <tr><td>Google Maps, 2ГИС</td><td>Нет данных о препятствиях и входах</td></tr>
+    <tr><td>BlindSquare, Lazarillo</td><td>Не ведут до двери, нет данных по Кокшетау</td></tr>
+    <tr><td>Be My Eyes</td><td>Нужны интернет и волонтёр</td></tr>
   </table>
 
-  <h2><span class="no">06</span>Бизнес-модель (предлагаемая)</h2>
+  <div class="src"><p>[1] Минтруда РК, по данным «МК Казахстан», 05.11.2025 · [2] ВОЗ · [3] Бюро национальной статистики РК, 01.01.2025</p></div>
+  <div class="folio">1 / 2</div>
+</section>
+
+<section class="page" style="padding-top: 10mm;">
+  <h2 style="margin-top:0"><span class="no">06</span>Бизнес-модель (предлагаемая)</h2>
   <ul>
-    <li><b>Пользователи:</b> бесплатно для незрячих людей и их близких.</li>
-    <li><b>B2G:</b> акиматы — покрытие районов и аудит доступности маршрутов.</li>
-    <li><b>B2B:</b> вузы, ЦОНы, клиники, ТЦ — маячки и навигация к своим входам.</li>
+    <li><b>Пользователям</b> — бесплатно.</li>
+    <li><b>Акиматы (B2G):</b> покрытие районов, аудит доступности.</li>
+    <li><b>Организации (B2B):</b> маячки у входов вузов, ЦОНов, клиник.</li>
     <li><b>Гранты и фонды</b> инклюзивных проектов.</li>
   </ul>
 
   <h2><span class="no">07</span>Что уже сделано</h2>
   <ul>
-    <li>Android-приложение SLUH 0.2.2, веб-версия для iPhone, демо-режим.</li>
-    <li>Карта Кокшетау на данных OpenStreetMap: 1 577 зданий, 183 перехода, 43 светофора; рассчитано покрытие 107 км² (48 % города).</li>
-    <li>Сервер и кабинет помощника работают в облаке; 219 автотестов пройдены.</li>
+    <li>Android-приложение SLUH 0.2.2 и веб-версия для iPhone.</li>
+    <li>Карта Кокшетау: 4 км², 1 577 зданий, 171,9 км пешеходной сети, 183 перехода.</li>
+    <li>Сервер и кабинет помощника работают онлайн; 219 автотестов пройдены.</li>
   </ul>
-  <div class="callout"><p><b>Ограничения:</b> испытаний с незрячими пользователями ещё не было, маячки не установлены, препятствия пока демонстрационные.</p></div>
+  <div class="callout"><b>Ограничения:</b> испытаний с незрячими ещё не было, маячки не установлены.</div>
 
   <h2><span class="no">08</span>План на 6 месяцев</h2>
   <table>
-    <tr><th>Период</th><th>Задачи</th></tr>
-    <tr><td>Месяцы 1–2</td><td>Проверка на телефонах; покрытие 107 км²; первые маячки в КУ им. Ш. Уалиханова.</td></tr>
-    <tr><td>Месяцы 3–4</td><td>Испытания с 10–15 незрячими пользователями; доработка; версия для iOS.</td></tr>
-    <tr><td>Месяцы 5–6</td><td>50 пользователей; пилот с акиматом или вузом; грантовая заявка.</td></tr>
+    <tr><th>Срок</th><th>Цель</th></tr>
+    <tr><td>Месяцы 1–2</td><td>Проверка на телефонах, первые маячки в КУ им. Уалиханова</td></tr>
+    <tr><td>Месяцы 3–4</td><td>Испытания с 10–15 незрячими, версия для iOS</td></tr>
+    <tr><td>Месяцы 5–6</td><td>50 пользователей, пилот с акиматом, грант</td></tr>
   </table>
 
   <h2><span class="no">09</span>Команда и потребности</h2>
-  <p><b>Бексеитов Алимхан</b> — автор проекта: разработка приложения и сервера, картографические данные, партнёрства.</p>
-  <p><b>Нужно:</b> доступ к сообществу незрячих для испытаний, финансирование 61 маячка, Mac и Apple Developer для iOS, консультация по персональным данным.</p>
+  <p><b>Бексеитов Алимхан</b> — автор проекта: разработка, карта, партнёрства.</p>
+  <p><b>Нужно:</b> доступ к сообществу незрячих, финансирование маячков, Mac для iOS, консультация по персональным данным.</p>
 
   <div class="links">
-    <div><span class="k">Код</span><a href="https://github.com/banamas/sluh">github.com/banamas/sluh</a></div>
-    <div><span class="k">Кабинет (демо, без входа)</span><a href="https://admin-production-f7e7a36e.up.railway.app">admin-production-f7e7a36e.up.railway.app</a></div>
-    <div><span class="k">Android APK</span><a href="https://github.com/banamas/sluh/releases/tag/v0.2.2">github.com/banamas/sluh/releases</a></div>
+    Код: <a href="https://github.com/banamas/sluh">github.com/banamas/sluh</a><br>
+    Демо: <a href="https://admin-production-f7e7a36e.up.railway.app">admin-production-f7e7a36e.up.railway.app</a>
   </div>
 
-  <div class="src"><p><b>Источники.</b> [1] Минтруда РК, по данным «МК Казахстан», 05.11.2025: mk-kz.kz/social/2025/11/05/osobyy-vzglyad.html · [2] ВОЗ: who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment · [3] БНС РК, по данным Казинформ: inform.kz/ru/kakim-budet-kokshetau-v-2050-godu-videnie-chinovnikov-i-naseleniya-8f72e5 · Данные карты и тестов — материалы проекта SLUH.</p></div>
-  <div class="folio">SLUH · 2 / 2</div>
+  <div class="src"><p><b>Источники.</b> [1] mk-kz.kz/social/2025/11/05/osobyy-vzglyad.html · [2] who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment · [3] inform.kz/ru/kakim-budet-kokshetau-v-2050-godu-videnie-chinovnikov-i-naseleniya-8f72e5</p></div>
+  <div class="folio">2 / 2</div>
 </section>
 
 </body>

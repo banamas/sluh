@@ -1,0 +1,84 @@
+{
+  "slug": "kokshetau-pilot",
+  "name": "Кокшетау — пилотная зона «Центр — набережная Копы — Болашак»",
+  "name_kk": "Көкшетау — «Орталық — Қопа жағалауы — Болашақ» пилоттық аймағы",
+  "name_en": "Kokshetau — City centre, Lake Kopa embankment & Bolashak pilot zone",
+  "city": "Кокшетау",
+  "country": "KZ",
+  "province": "Акмолинская область",
+  "timezone": "Asia/Almaty",
+  "default_language": "ru",
+  "is_pilot": true,
+  "dataset_version": "v3-2026-10-18",
+  "bbox": [
+    69.3595,
+    53.2755,
+    69.395,
+    53.3165
+  ],
+  "center": [
+    69.3712,
+    53.2835
+  ],
+  "boundary": "boundary.geojson",
+  "osm_extracts": [
+    {
+      "file": "osm_extract.json",
+      "bbox": [
+        69.36,
+        53.277,
+        69.382,
+        53.29
+      ],
+      "downloaded_at": "2026-10-01",
+      "source": "api.openstreetmap.org /api/0.6/map",
+      "area": "исходная зона «Университет»"
+    },
+    {
+      "file": "osm_extract_embankment.json",
+      "bbox": [
+        69.36,
+        53.286,
+        69.383,
+        53.302
+      ],
+      "downloaded_at": "2026-10-17",
+      "source": "api.openstreetmap.org /api/0.6/map",
+      "area": "набережная озера Копа (Жагалау)"
+    },
+    {
+      "file": "osm_extract_center.json",
+      "bbox": [
+        69.38,
+        53.276,
+        69.4,
+        53.296
+      ],
+      "downloaded_at": "2026-10-18",
+      "source": "api.openstreetmap.org /api/0.6/map",
+      "area": "центр города (акимат, ЦОН, суд, библиотека, Центральный рынок, проспект Назарбаева)"
+    },
+    {
+      "file": "osm_extract_bolashak.json",
+      "bbox": [
+        69.368,
+        53.295,
+        69.398,
+        53.318
+      ],
+      "downloaded_at": "2026-10-18",
+      "source": "api.openstreetmap.org /api/0.6/map",
+      "area": "проспект Назарбаева к северу от набережной и «Болашак сарайы» (место AQMOLA POWER)"
+    }
+  ],
+  "demo_layer": "demo_layer.json",
+  "beacon_plan": "beacon_plan.geojson",
+  "previous_dataset": "v2",
+  "osm_attribution": "© OpenStreetMap contributors (ODbL). Extracts downloaded via api.openstreetmap.org /api/0.6/map: osm_extract.json (2026-10-01); osm_extract_embankment.json (2026-10-17); osm_extract_center.json (2026-10-18); osm_extract_bolashak.json (2026-10-18)",
+  "config": {
+    "last_meters_radius_m": 40,
+    "arrival_radius_m": 4,
+    "off_route_threshold_m": 18,
+    "walking_speed_mps": 1.1
+  }
+}

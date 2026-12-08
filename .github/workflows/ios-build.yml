@@ -1,0 +1,79 @@
+# iOS build check on a GitHub-hosted Mac: proves that the iPhone version compiles, without an Apple
+# Developer account and without a Mac of your own.
+#
+# What it produces (Actions -> run -> Artifacts):
+#   * SLUH-ios-simulator-app  — SLUH.app for the iOS Simulator (opens on any Mac with Xcode);
+#   * SLUH-ios-unsigned-ipa   — device build WITHOUT a signature. An iPhone installs only signed apps:
+#                               it must be signed first (Apple ID in Xcode, or TestFlight via EAS — see
+#                               IOS_TESTFLIGHT_RU.md). It is not an installable file on its own.
+# Start it: GitHub -> Actions -> "iOS build" -> Run workflow (or push changes in mobile/).
+# macOS minutes count 10x against the free quota of private repositories (a run takes ~25-40 min).
+name: iOS build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'mobile/**'
+      - '.github/workflows/ios-build.yml'
+
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Unit, accessibility and voice tests
+        run: npx jest --ci
+
+      - name: iOS configuration check (Info.plist, permissions, URL scheme)
+        run: npm run check:ios
+
+      - name: Generate the Xcode project (expo prebuild + CocoaPods)
+        run: npx expo prebuild -p ios --clean
+
+      - name: Build for the iOS Simulator (no signing)
+        run: |
+          set -o pipefail
+          xcodebuild -workspace ios/SLUH.xcworkspace -scheme SLUH -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -n 60
+
+      - name: Device build without signature
+        run: |
+          set -o pipefail
+          xcodebuild -workspace ios/SLUH.xcworkspace -scheme SLUH -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -archivePath build/SLUH.xcarchive \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" archive | tail -n 60
+          mkdir -p build/Payload
+          cp -R build/SLUH.xcarchive/Products/Applications/SLUH.app build/Payload/
+          (cd build && zip -qry SLUH-unsigned.ipa Payload)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SLUH-ios-simulator-app
+          path: mobile/build/Build/Products/Release-iphonesimulator/SLUH.app
+          retention-days: 14
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SLUH-ios-unsigned-ipa
+          path: mobile/build/SLUH-unsigned.ipa
+          retention-days: 14

@@ -1,0 +1,443 @@
+{
+ "computed_at": "2026-10-19T11:25+05:00",
+ "city_km2": 222.94131438069536,
+ "plots_km2": {
+  "1": 33.43902423525574,
+  "2": 73.57063374625574,
+  "3": 72.45592717507182,
+  "4": 43.473556303076684
+ },
+ "latest_osm_edit": "2026-10-18T10:51:31Z",
+ "osm_cells": 42,
+ "osm_elements": {
+  "nodes": 113356,
+  "ways": 20768,
+  "relations": 132
+ },
+ "zones": {
+  "v3_before": {
+   "area_km2": 4.00000124803732,
+   "water_km2": 0.234537436950462,
+   "network_km": 171.88687174682727,
+   "segments": {
+    "road_residential": 117,
+    "stairs": 7,
+    "path": 3,
+    "road_main": 79,
+    "sidewalk": 214,
+    "road_service": 451,
+    "footway": 230,
+    "pedestrian": 83,
+    "crosswalk": 38
+   },
+   "by_kind_km": {
+    "road_residential": 34.386615719755554,
+    "stairs": 0.16531418079037963,
+    "path": 4.510392991303746,
+    "road_main": 27.89138315882703,
+    "sidewalk": 37.10513244502018,
+    "road_service": 41.82161608792677,
+    "footway": 20.553857505855763,
+    "pedestrian": 4.826577967212455,
+    "crosswalk": 0.6259816901354485
+   },
+   "components": 5,
+   "main_share": 0.9967461791417392,
+   "isolated_len_m": 559.2890885510133,
+   "a11y_share": 0.3569685140627354,
+   "surface_share": 0.2915392365531467,
+   "buildings": 1576,
+   "addresses": 1247,
+   "points": {
+    "traffic_signals": 43,
+    "crossing_point": 183,
+    "bus_stop": 46,
+    "entrance": 30,
+    "poi": 304,
+    "crossing_signals": 11,
+    "bench": 20
+   },
+   "poi_cat": {
+    "shop": 98,
+    "supermarket": 34,
+    "atm": 26,
+    "cafe": 22,
+    "bank": 19,
+    "government": 17,
+    "restaurant": 15,
+    "clinic": 12,
+    "pharmacy": 12,
+    "kindergarten": 6,
+    "university": 5,
+    "post_office": 4
+   }
+  },
+  "plot1": {
+   "area_km2": 33.43902423525574,
+   "water_km2": 2.490903106850124,
+   "network_km": 174.26641264955703,
+   "segments": {
+    "path": 17,
+    "road_residential": 111,
+    "road_main": 45,
+    "road_service": 290,
+    "sidewalk": 180,
+    "stairs": 3,
+    "pedestrian": 26,
+    "footway": 121,
+    "crosswalk": 25
+   },
+   "by_kind_km": {
+    "path": 7.802514353107475,
+    "road_residential": 36.91163564534393,
+    "road_main": 31.46409457771761,
+    "road_service": 54.43880120250192,
+    "sidewalk": 32.57541916341626,
+    "stairs": 0.11937704042371938,
+    "pedestrian": 2.4184001687760572,
+    "footway": 8.224435395058881,
+    "crosswalk": 0.3117351032110539
+   },
+   "components": 7,
+   "main_share": 0.7338986344205811,
+   "isolated_len_m": 46372.53038067365,
+   "a11y_share": 0.47358808339912345,
+   "surface_share": 0.42013004808248117,
+   "buildings": 1423,
+   "addresses": 1130,
+   "points": {
+    "entrance": 8,
+    "poi": 202,
+    "traffic_signals": 20,
+    "crossing_point": 132,
+    "bus_stop": 27,
+    "crossing_signals": 2,
+    "bench": 4
+   },
+   "poi_cat": {
+    "shop": 65,
+    "atm": 19,
+    "cafe": 16,
+    "restaurant": 13,
+    "bank": 13,
+    "government": 13,
+    "supermarket": 11,
+    "pharmacy": 9,
+    "clinic": 7,
+    "place_of_worship": 5,
+    "fast_food": 4,
+    "hospital": 4
+   }
+  },
+  "plot2": {
+   "area_km2": 73.57063374625574,
+   "water_km2": 14.744275874122575,
+   "network_km": 358.50451095984516,
+   "segments": {
+    "road_residential": 224,
+    "road_main": 79,
+    "path": 136,
+    "road_service": 895,
+    "pedestrian": 58,
+    "sidewalk": 63,
+    "footway": 298,
+    "crosswalk": 33,
+    "stairs": 6
+   },
+   "by_kind_km": {
+    "road_residential": 92.32222087060754,
+    "road_main": 44.1768563930186,
+    "path": 45.68926622447387,
+    "road_service": 130.84034933950042,
+    "pedestrian": 2.5944826838586166,
+    "sidewalk": 9.33980419070902,
+    "footway": 32.73876533135047,
+    "crosswalk": 0.743371149279936,
+    "stairs": 0.05939477704657824
+   },
+   "components": 31,
+   "main_share": 0.7949940009440117,
+   "isolated_len_m": 73495.57543540176,
+   "a11y_share": 0.29045745384803157,
+   "surface_share": 0.2742898793154573,
+   "buildings": 6188,
+   "addresses": 4145,
+   "points": {
+    "poi": 223,
+    "bus_stop": 69,
+    "traffic_signals": 51,
+    "crossing_point": 114,
+    "entrance": 28,
+    "bench": 16,
+    "crossing_signals": 22
+   },
+   "poi_cat": {
+    "shop": 90,
+    "supermarket": 30,
+    "cafe": 15,
+    "atm": 15,
+    "kindergarten": 12,
+    "school": 9,
+    "clinic": 8,
+    "bank": 7,
+    "pharmacy": 6,
+    "restaurant": 6,
+    "government": 5,
+    "hospital": 3
+   }
+  },
+  "v4_after_plots_1_2": {
+   "area_km2": 107.0124241172842,
+   "water_km2": 17.235178980972695,
+   "network_km": 491.94339505192966,
+   "segments": {
+    "path": 144,
+    "road_residential": 314,
+    "road_main": 117,
+    "road_service": 1157,
+    "sidewalk": 222,
+    "stairs": 9,
+    "pedestrian": 84,
+    "footway": 347,
+    "crosswalk": 57
+   },
+   "by_kind_km": {
+    "path": 49.63331472451844,
+    "road_residential": 119.87410317613643,
+    "road_main": 61.037539766439274,
+    "road_service": 181.16019397587007,
+    "sidewalk": 37.43214172132078,
+    "stairs": 0.17877181747029763,
+    "pedestrian": 5.012882852634672,
+    "footway": 36.571827652674024,
+    "crosswalk": 1.0426193648655553
+   },
+   "components": 33,
+   "main_share": 0.8479554356087908,
+   "isolated_len_m": 74797.31920580292,
+   "a11y_share": 0.34926550851262483,
+   "surface_share": 0.3264042729621586,
+   "buildings": 7588,
+   "addresses": 5275,
+   "points": {
+    "poi": 425,
+    "bus_stop": 96,
+    "traffic_signals": 71,
+    "entrance": 36,
+    "crossing_point": 246,
+    "crossing_signals": 24,
+    "bench": 20
+   },
+   "poi_cat": {
+    "shop": 155,
+    "supermarket": 41,
+    "atm": 34,
+    "cafe": 31,
+    "bank": 20,
+    "restaurant": 19,
+    "government": 18,
+    "clinic": 15,
+    "pharmacy": 15,
+    "kindergarten": 13,
+    "school": 11,
+    "hospital": 7
+   }
+  }
+ },
+ "routes": {
+  "r1": {
+   "from": "Общество слепых, ул. Ауельбекова, 22",
+   "to": "Площадь Абылай хана (Областной акимат)",
+   "length_m": 1716,
+   "straight_m": 1371,
+   "snap_start_m": 40.1,
+   "snap_end_m": 33.2,
+   "by_kind_m": {
+    "footway": 52,
+    "sidewalk": 1246,
+    "crosswalk": 12,
+    "road_residential": 226,
+    "road_main": 137,
+    "road_service": 43
+   },
+   "crossings": 2,
+   "steps": [
+    {
+     "label": "внутриквартальный проезд",
+     "kind": "road_service",
+     "m": 43
+    },
+    {
+     "label": "улица Канай би",
+     "kind": "road_main",
+     "m": 137
+    },
+    {
+     "label": "улица Дзержинского",
+     "kind": "road_residential",
+     "m": 116
+    },
+    {
+     "label": "улица Глинина",
+     "kind": "road_residential",
+     "m": 110
+    },
+    {
+     "label": "тротуар, улица Абая",
+     "kind": "sidewalk",
+     "m": 638
+    },
+    {
+     "label": "переход через ул. Зарапа Темирбекова",
+     "kind": "crosswalk",
+     "m": 23
+    },
+    {
+     "label": "тротуар, улица Абая",
+     "kind": "sidewalk",
+     "m": 650
+    }
+   ]
+  },
+  "r2": {
+   "from": "Площадь Абылай хана (Областной акимат)",
+   "to": "Набережная «Жагалау»",
+   "length_m": 2075,
+   "straight_m": 1432,
+   "snap_start_m": 33.2,
+   "snap_end_m": 23.6,
+   "by_kind_m": {
+    "footway": 1369,
+    "crosswalk": 44,
+    "road_residential": 449,
+    "sidewalk": 213
+   },
+   "crossings": 5,
+   "steps": [
+    {
+     "label": "пешеходная дорожка",
+     "kind": "footway",
+     "m": 171
+    },
+    {
+     "label": "пешеходная дорожка, улица Мухтара Ауэзова",
+     "kind": "footway",
+     "m": 50
+    },
+    {
+     "label": "переход через ул. Мухтара Ауэзова",
+     "kind": "crosswalk",
+     "m": 22
+    },
+    {
+     "label": "тротуар, улица Биржан сала",
+     "kind": "sidewalk",
+     "m": 35
+    },
+    {
+     "label": "тротуар, улица Мухтара Ауэзова",
+     "kind": "sidewalk",
+     "m": 155
+    },
+    {
+     "label": "пешеходная дорожка, улица Бауржана Момышулы",
+     "kind": "footway",
+     "m": 82
+    },
+    {
+     "label": "улица Бауржана Момышулы",
+     "kind": "road_residential",
+     "m": 392
+    },
+    {
+     "label": "жилая улица",
+     "kind": "road_residential",
+     "m": 57
+    },
+    {
+     "label": "пешеходная дорожка, улица Сакена Жунусова",
+     "kind": "footway",
+     "m": 250
+    },
+    {
+     "label": "пешеходная дорожка",
+     "kind": "footway",
+     "m": 148
+    },
+    {
+     "label": "пешеходная дорожка, улица Осипенко",
+     "kind": "footway",
+     "m": 136
+    },
+    {
+     "label": "переход через ул. Осипенко",
+     "kind": "crosswalk",
+     "m": 22
+    },
+    {
+     "label": "пешеходная дорожка, улица Осипенко",
+     "kind": "footway",
+     "m": 57
+    },
+    {
+     "label": "пешеходная дорожка",
+     "kind": "footway",
+     "m": 405
+    },
+    {
+     "label": "Береговая улица (Жагалау)",
+     "kind": "footway",
+     "m": 92
+    }
+   ]
+  },
+  "r3": {
+   "from": "Набережная «Жагалау»",
+   "to": "«Болашак сарайы»",
+   "length_m": 1890,
+   "straight_m": 1635,
+   "snap_start_m": 23.6,
+   "snap_end_m": 6.2,
+   "by_kind_m": {
+    "footway": 1190,
+    "path": 245,
+    "road_service": 93,
+    "road_main": 141,
+    "road_residential": 221
+   },
+   "crossings": 0,
+   "steps": [
+    {
+     "label": "Береговая улица (Жагалау)",
+     "kind": "footway",
+     "m": 472
+    },
+    {
+     "label": "внутриквартальный проезд",
+     "kind": "road_service",
+     "m": 79
+    },
+    {
+     "label": "проспект Нурсултана Назарбаева",
+     "kind": "road_main",
+     "m": 155
+    },
+    {
+     "label": "дорожка",
+     "kind": "path",
+     "m": 245
+    },
+    {
+     "label": "пешеходная дорожка, проспект Нурсултана Назарбаева",
+     "kind": "footway",
+     "m": 856
+    },
+    {
+     "label": "пешеходная дорожка",
+     "kind": "footway",
+     "m": 84
+    }
+   ]
+  }
+ }
+}

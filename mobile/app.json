@@ -1,0 +1,162 @@
+{
+  "expo": {
+    "name": "SLUH",
+    "slug": "sluh",
+    "scheme": "sluh",
+    "version": "0.2.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0F14",
+    "description": "SLUH — Sound-based Local Urban Help: voice-first assistive pedestrian navigation for blind and low-vision people.",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0F14"
+    },
+    "ios": {
+      "bundleIdentifier": "kz.sluh.app",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SLUH ведёт вас по маршруту и предупреждает о препятствиях.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "SLUH продолжает голосовую навигацию при выключенном экране.",
+        "NSCameraUsageDescription": "Камера нужна для функции «Что передо мной?».",
+        "NSMicrophoneUsageDescription": "Микрофон нужен, чтобы вы могли назвать пункт назначения голосом.",
+        "NSSpeechRecognitionUsageDescription": "Распознавание речи превращает голосовые команды в текст.",
+        "NSBluetoothAlwaysUsageDescription": "Bluetooth нужен для поиска маячков у входов и переходов.",
+        "UIBackgroundModes": [
+          "location",
+          "audio"
+        ],
+        "NSLocationAlwaysUsageDescription": "SLUH продолжает голосовую навигацию при выключенном экране.",
+        "NSLocalNetworkUsageDescription": "Нужно для связи с сервером SLUH в локальной сети на демонстрации.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      },
+      "buildNumber": "3",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "kz.sluh.app",
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F14",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "VIBRATE",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT"
+      ],
+      "blockedPermissions": [
+        "android.permission.SEND_SMS"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "SLUH продолжает голосовую навигацию при выключенном экране.",
+          "locationWhenInUsePermission": "SLUH ведёт вас по маршруту и предупреждает о препятствиях.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true,
+          "isIosBackgroundLocationEnabled": true,
+          "motionUsagePermission": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Камера нужна для функции «Что передо мной?».",
+          "microphonePermission": "Микрофон нужен, чтобы вы могли назвать пункт назначения голосом.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Микрофон нужен, чтобы вы могли назвать пункт назначения голосом.",
+          "speechRecognitionPermission": "Распознавание речи превращает голосовые команды в текст.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.as",
+            "com.google.android.tts"
+          ]
+        }
+      ],
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "modes": [],
+          "bluetoothAlwaysPermission": "Bluetooth нужен для поиска маячков у входов и переходов.",
+          "neverForLocation": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true,
+            "useLegacyPackaging": true
+          }
+        }
+      ],
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": false
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Микрофон нужен, чтобы вы могли назвать пункт назначения голосом.",
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/android-icon-monochrome.png",
+          "color": "#FFC93C",
+          "defaultChannel": "events"
+        }
+      ],
+      "./plugins/withSluhLaunchers"
+    ],
+    "extra": {
+      "eas": {}
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "SLUH — голосовая навигация",
+      "shortName": "SLUH",
+      "lang": "ru",
+      "description": "SLUH — голосовая пешеходная навигация для незрячих и слабовидящих людей (пилот Кокшетау).",
+      "themeColor": "#0B0F14",
+      "backgroundColor": "#0B0F14",
+      "display": "standalone",
+      "orientation": "portrait",
+      "startUrl": "/",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

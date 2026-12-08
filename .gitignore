@@ -1,0 +1,22 @@
+.env
+**/__pycache__/
+**/.venv/
+**/.pytest_cache/
+**/.ruff_cache/
+**/node_modules/
+mobile/.expo/
+mobile/android/
+mobile/ios/
+admin/dist/
+data/models/*.onnx
+*.apk
+*.aab
+*.keystore
+!mobile/debug.keystore
+mobile/src/map/maplibre.generated.ts
+mobile/dist-web/
+
+# local / archives
+.claude/
+sluh-mvp.zip
+*.tsbuildinfo

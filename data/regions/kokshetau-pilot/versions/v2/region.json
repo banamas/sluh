@@ -1,0 +1,60 @@
+{
+  "slug": "kokshetau-pilot",
+  "name": "Кокшетау — пилотная зона «Университет — набережная Копы»",
+  "name_kk": "Көкшетау — «Университет — Қопа жағалауы» пилоттық аймағы",
+  "name_en": "Kokshetau — University & Lake Kopa embankment pilot zone",
+  "city": "Кокшетау",
+  "country": "KZ",
+  "province": "Акмолинская область",
+  "timezone": "Asia/Almaty",
+  "default_language": "ru",
+  "is_pilot": true,
+  "dataset_version": "v2-2026-10-17",
+  "bbox": [
+    69.36,
+    53.277,
+    69.383,
+    53.302
+  ],
+  "center": [
+    69.3712,
+    53.2835
+  ],
+  "boundary": "boundary.geojson",
+  "osm_extracts": [
+    {
+      "file": "../../osm_extract.json",
+      "bbox": [
+        69.36,
+        53.277,
+        69.382,
+        53.29
+      ],
+      "downloaded_at": "2026-10-01",
+      "source": "api.openstreetmap.org /api/0.6/map",
+      "area": "исходная зона «Университет»"
+    },
+    {
+      "file": "../../osm_extract_embankment.json",
+      "bbox": [
+        69.36,
+        53.286,
+        69.383,
+        53.302
+      ],
+      "downloaded_at": "2026-10-17",
+      "source": "api.openstreetmap.org /api/0.6/map",
+      "area": "набережная озера Копа (Жагалау)"
+    }
+  ],
+  "demo_layer": "../../demo_layer.json",
+  "beacon_plan": "beacon_plan.geojson",
+  "previous_dataset": "v1",
+  "osm_attribution": "© OpenStreetMap contributors (ODbL). Extracts downloaded via api.openstreetmap.org /api/0.6/map on 2026-10-01 (university area) and 2026-10-17 (Lake Kopa embankment).",
+  "config": {
+    "last_meters_radius_m": 40,
+    "arrival_radius_m": 4,
+    "off_route_threshold_m": 18,
+    "walking_speed_mps": 1.1
+  }
+}

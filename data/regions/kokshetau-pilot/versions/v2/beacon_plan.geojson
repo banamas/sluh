@@ -1,0 +1,606 @@
+{
+ "type": "FeatureCollection",
+ "name": "SLUH — план размещения BLE-маячков (planned, не установлены)",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3791693,
+     53.2866724
+    ]
+   },
+   "properties": {
+    "ref": "plan-001",
+    "name": "План: вход — Казахский музыкально-драматический театр им. Ш.Кусаинова",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/1891228829 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3779407,
+     53.2866705
+    ]
+   },
+   "properties": {
+    "ref": "plan-002",
+    "name": "План: вход — Национальный банк Республики Казахстан",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/4491339436 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3706017,
+     53.2833539
+    ]
+   },
+   "properties": {
+    "ref": "plan-003",
+    "name": "План: вход — Кокшетауский государственный университет им. Ш. Уалиханова, Главный корпус",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/4645521230 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3763536,
+     53.2871001
+    ]
+   },
+   "properties": {
+    "ref": "plan-004",
+    "name": "План: вход — ЦеснаБанк",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/5077250752 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.375423,
+     53.2833029
+    ]
+   },
+   "properties": {
+    "ref": "plan-005",
+    "name": "План: вход — ТД \"Satti\"",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/3088908897 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3751596,
+     53.283867
+    ]
+   },
+   "properties": {
+    "ref": "plan-006",
+    "name": "План: вход — ЦУМ",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/5077250749 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3749584,
+     53.2855252
+    ]
+   },
+   "properties": {
+    "ref": "plan-007",
+    "name": "План: вход — Кинотеатр \"Cinema Alem\"",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/5077250751 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3800242,
+     53.2896442
+    ]
+   },
+   "properties": {
+    "ref": "plan-008",
+    "name": "План: вход — ТД \"Империал\"",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/5077250756 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3811599,
+     53.2897041
+    ]
+   },
+   "properties": {
+    "ref": "plan-009",
+    "name": "План: вход — Пайда",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/5077250759 entrance=main",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3705429,
+     53.2887653
+    ]
+   },
+   "properties": {
+    "ref": "plan-010",
+    "name": "План: вход на набережную (береговая дорожка)",
+    "purpose": "embankment",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/1410861493 highway=footway",
+    "zone": "kopa-embankment",
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.370391,
+     53.2884464
+    ]
+   },
+   "properties": {
+    "ref": "plan-011",
+    "name": "План: вход на набережную (береговая дорожка)",
+    "purpose": "embankment",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/1423039232 highway=footway",
+    "zone": "kopa-embankment",
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3807125,
+     53.3005665
+    ]
+   },
+   "properties": {
+    "ref": "plan-012",
+    "name": "План: вход на набережную (береговая дорожка)",
+    "purpose": "embankment",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/178750196 highway=footway",
+    "zone": "kopa-embankment",
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3828588,
+     53.3019369
+    ]
+   },
+   "properties": {
+    "ref": "plan-013",
+    "name": "План: вход на набережную (береговая дорожка)",
+    "purpose": "embankment",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/1423039234 highway=footway",
+    "zone": "kopa-embankment",
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3785561,
+     53.2976271
+    ]
+   },
+   "properties": {
+    "ref": "plan-014",
+    "name": "План: вход на набережную (береговая дорожка)",
+    "purpose": "embankment",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/1451667454 highway=footway",
+    "zone": "kopa-embankment",
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3792374,
+     53.2963692
+    ]
+   },
+   "properties": {
+    "ref": "plan-015",
+    "name": "План: вход на набережную (береговая дорожка)",
+    "purpose": "embankment",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/1454410544 highway=footway",
+    "zone": "kopa-embankment",
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3757233,
+     53.2866986
+    ]
+   },
+   "properties": {
+    "ref": "plan-016",
+    "name": "План: остановка «Остановка»",
+    "purpose": "stop",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/3019850167 bus_stop",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3717168,
+     53.2832831
+    ]
+   },
+   "properties": {
+    "ref": "plan-017",
+    "name": "План: остановка «Университет»",
+    "purpose": "stop",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/3037412370 bus_stop",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3720884,
+     53.2827795
+    ]
+   },
+   "properties": {
+    "ref": "plan-018",
+    "name": "План: остановка «Университет»",
+    "purpose": "stop",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/3037412371 bus_stop",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3732245,
+     53.2822188
+    ]
+   },
+   "properties": {
+    "ref": "plan-019",
+    "name": "План: остановка «Университет»",
+    "purpose": "stop",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/3037412372 bus_stop",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3751604,
+     53.2825976
+    ]
+   },
+   "properties": {
+    "ref": "plan-020",
+    "name": "План: остановка «Универмаг»",
+    "purpose": "stop",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/3037412373 bus_stop",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.381066,
+     53.283146
+    ]
+   },
+   "properties": {
+    "ref": "plan-021",
+    "name": "План: остановка «Поликлиника»",
+    "purpose": "stop",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM node/3037412374 bus_stop",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.379491,
+     53.2873221
+    ]
+   },
+   "properties": {
+    "ref": "plan-022",
+    "name": "План: переход через улица Мухтара Ауэзова (без светофора)",
+    "purpose": "crossing",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/475843764 footway=crossing",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3752563,
+     53.286811
+    ]
+   },
+   "properties": {
+    "ref": "plan-023",
+    "name": "План: переход через улица Мухтара Ауэзова (без светофора)",
+    "purpose": "crossing",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/475844107 footway=crossing",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3758741,
+     53.2844477
+    ]
+   },
+   "properties": {
+    "ref": "plan-024",
+    "name": "План: переход через улица Абая (без светофора)",
+    "purpose": "crossing",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/475845846 footway=crossing",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3776404,
+     53.2846632
+    ]
+   },
+   "properties": {
+    "ref": "plan-025",
+    "name": "План: переход через улица Абая (без светофора)",
+    "purpose": "crossing",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/475846377 footway=crossing",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3713778,
+     53.2839974
+    ]
+   },
+   "properties": {
+    "ref": "plan-026",
+    "name": "План: переход через улица Абая (без светофора)",
+    "purpose": "crossing",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/475875328 footway=crossing",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3718378,
+     53.2841649
+    ]
+   },
+   "properties": {
+    "ref": "plan-027",
+    "name": "План: переход через улица Абая (без светофора)",
+    "purpose": "crossing",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/475875333 footway=crossing",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3798675,
+     53.2830187
+    ]
+   },
+   "properties": {
+    "ref": "plan-028",
+    "name": "План: переход через улица Ауельбекова (без светофора)",
+    "purpose": "crossing",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/476219304 footway=crossing",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3745941,
+     53.2876111
+    ]
+   },
+   "properties": {
+    "ref": "plan-029",
+    "name": "План: лестница (начало)",
+    "purpose": "stairs",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/478975516 highway=steps",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3701696,
+     53.2850221
+    ]
+   },
+   "properties": {
+    "ref": "plan-030",
+    "name": "План: вход — КГУ им. Ш.Уалиханова (корпус 2) (дверь уточнить)",
+    "purpose": "entrance",
+    "installation_status": "planned",
+    "beacon_type": "ibeacon",
+    "basis": "OSM way/169122644 university",
+    "zone": null,
+    "description": "Предлагаемое место установки маячка. Физического маячка нет. Перед установкой: проверить место крепления, питание, высоту (1.5–2.5 м), обзор и согласовать с владельцем объекта."
+   }
+  }
+ ]
+}

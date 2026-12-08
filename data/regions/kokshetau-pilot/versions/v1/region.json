@@ -1,0 +1,46 @@
+{
+  "slug": "kokshetau-pilot",
+  "name": "Кокшетау — пилотная зона «Университет»",
+  "name_kk": "Көкшетау — «Университет» пилоттық аймағы",
+  "name_en": "Kokshetau — University pilot zone",
+  "city": "Кокшетау",
+  "country": "KZ",
+  "province": "Акмолинская область",
+  "timezone": "Asia/Almaty",
+  "default_language": "ru",
+  "is_pilot": true,
+  "bbox": [
+    69.36,
+    53.277,
+    69.382,
+    53.29
+  ],
+  "center": [
+    69.3712,
+    53.2835
+  ],
+  "osm_extract": "../../osm_extract.json",
+  "demo_layer": "../../demo_layer.json",
+  "osm_attribution": "© OpenStreetMap contributors (ODbL). Extract downloaded via api.openstreetmap.org /api/0.6/map on 2026-10-01.",
+  "config": {
+    "last_meters_radius_m": 40,
+    "arrival_radius_m": 4,
+    "off_route_threshold_m": 18,
+    "walking_speed_mps": 1.1
+  },
+  "dataset_version": "v1-2026-10-01",
+  "osm_extracts": [
+    {
+      "file": "../../osm_extract.json",
+      "bbox": [
+        69.36,
+        53.277,
+        69.382,
+        53.29
+      ],
+      "downloaded_at": "2026-10-01",
+      "source": "api.openstreetmap.org /api/0.6/map"
+    }
+  ],
+  "note": "Исходная пилотная зона (до расширения на набережную). Для отката: python -m app.scripts.seed --region kokshetau-pilot --dataset v1"
+}

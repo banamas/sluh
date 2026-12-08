@@ -1,0 +1,219 @@
+{
+  "label": "Демонстрационные данные пилотной зоны",
+  "notice": "Все объекты в этом файле созданы для демонстрации SLUH и помечены is_demo=true. Их координаты привязаны к реальной карте OSM, но сами препятствия, маячки и дополнительные входы НЕ являются результатом полевого обследования и требуют проверки на месте.",
+  "poi_aliases": [
+    {
+      "match_source_ref": "relation/7465181",
+      "aliases": [
+        "университет",
+        "университет Уалиханова",
+        "Кокшетауский университет имени Шокана Уалиханова",
+        "КУ имени Уалиханова",
+        "главный корпус университета",
+        "университет на Абая",
+        "Уәлиханов атындағы университет",
+        "университет Уәлиханов",
+        "Ualikhanov University"
+      ],
+      "name_kk": "Ш. Уәлиханов атындағы Көкшетау университеті, бас ғимарат",
+      "name_en": "Sh. Ualikhanov Kokshetau University, main building"
+    }
+  ],
+  "entrances": [
+    {
+      "ref": "demo-entrance-ku-tower",
+      "building_source_ref": "relation/7465181",
+      "poi_source_ref": "relation/7465181",
+      "name": "Боковой вход (корпус-высотка)",
+      "entrance_type": "side",
+      "is_primary": false,
+      "lon": 69.37125,
+      "lat": 53.283425,
+      "description": "Демонстрационный боковой вход на северной стене 8-этажного корпуса. Требует полевой проверки.",
+      "accessibility": {"note": "demo", "door": "hinged"}
+    }
+  ],
+  "obstacles": [
+    {
+      "ref": "demo-obstacle-abay-facade",
+      "type": "construction_barrier",
+      "name": "Строительное ограждение",
+      "description": "Ремонт фасада, тротуар по улице Абая сужен ограждением (демо).",
+      "risk_level": "high",
+      "geometry": {"type": "Point", "coordinates": [69.37118, 53.283946]},
+      "warning_radius_m": 25,
+      "blocks_passage": false,
+      "valid_days": 30,
+      "voice_warning": "Внимание. Строительное ограждение, тротуар сужен.",
+      "voice_warning_kk": "Назар аударыңыз. Құрылыс қоршауы, тротуар тарылған.",
+      "voice_warning_en": "Caution. Construction barrier, the sidewalk is narrowed."
+    },
+    {
+      "ref": "demo-obstacle-live-auelbekova",
+      "demo_role": "live",
+      "active": false,
+      "type": "construction_barrier",
+      "name": "Временное ограждение — проход закрыт",
+      "description": "Появляется во время демо-маршрута, чтобы показать перестроение в реальном времени (демо).",
+      "risk_level": "high",
+      "geometry": {"type": "Point", "coordinates": [69.373974, 53.282525]},
+      "warning_radius_m": 25,
+      "blocks_passage": true,
+      "valid_days": 1,
+      "voice_warning": "строительное ограждение",
+      "voice_warning_kk": "құрылыс қоршауы",
+      "voice_warning_en": "construction barrier"
+    },
+    {
+      "ref": "demo-obstacle-pit-dzerzhinsky",
+      "type": "pit",
+      "name": "Яма на тротуаре",
+      "description": "Открытый колодец/яма у края тротуара (демо).",
+      "risk_level": "high",
+      "geometry": {"type": "Point", "coordinates": [69.37455, 53.28408]},
+      "warning_radius_m": 20,
+      "valid_days": 14
+    },
+    {
+      "ref": "demo-obstacle-broken-tiles",
+      "type": "broken_pavement",
+      "name": "Разбитая плитка",
+      "description": "Участок разбитой тротуарной плитки около 10 метров (демо).",
+      "risk_level": "medium",
+      "geometry": {"type": "LineString", "coordinates": [[69.37760, 53.28268], [69.37775, 53.28270]]},
+      "warning_radius_m": 15,
+      "valid_days": 60
+    },
+    {
+      "ref": "demo-obstacle-pole",
+      "type": "pole",
+      "name": "Столб посреди тротуара",
+      "description": "Опора освещения сужает проход (демо).",
+      "risk_level": "low",
+      "geometry": {"type": "Point", "coordinates": [69.37012, 53.28382]},
+      "warning_radius_m": 8,
+      "valid_days": 365
+    },
+    {
+      "ref": "demo-obstacle-height-drop",
+      "type": "height_drop",
+      "name": "Перепад высоты",
+      "description": "Высокий бордюр без понижения у въезда во двор (демо).",
+      "risk_level": "medium",
+      "geometry": {"type": "Point", "coordinates": [69.36855, 53.28277]},
+      "warning_radius_m": 12,
+      "valid_days": 365
+    }
+  ],
+  "danger_zones": [
+    {
+      "ref": "demo-danger-abay-temirbekova",
+      "type": "intersection",
+      "name": "Перекрёсток Абая — Темирбекова",
+      "description": "Интенсивное движение, поворачивающий транспорт (демо-оценка).",
+      "risk_level": "medium",
+      "geometry": {"type": "Polygon", "coordinates": [[[69.37165, 53.28380], [69.37215, 53.28380], [69.37215, 53.28410], [69.37165, 53.28410], [69.37165, 53.28380]]]},
+      "warning_radius_m": 15,
+      "voice_warning": "Сложный перекрёсток с интенсивным движением. Будьте внимательны."
+    }
+  ],
+  "safe_zones": [
+    {
+      "ref": "demo-safe-ku-forecourt",
+      "type": "pedestrian_zone",
+      "name": "Пешеходная площадь перед главным корпусом",
+      "description": "Пешеходная зона без автомобильного движения (геометрия из OSM, статус безопасной зоны — демо-оценка).",
+      "geometry": {"type": "Polygon", "coordinates": [[[69.370286, 53.283825], [69.370964, 53.283891], [69.37109, 53.28346], [69.370399, 53.283396], [69.370286, 53.283825]]]}
+    }
+  ],
+  "beacons": [
+    {
+      "ref": "demo-beacon-ku-main",
+      "name": "DEMO BEACON A — главный вход университета",
+      "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+      "major": 100,
+      "minor": 1,
+      "lon": 69.3706017,
+      "lat": 53.2833639,
+      "purpose": "entrance",
+      "zone": "ku-main",
+      "entrance_source_ref": "node/4645521230",
+      "announcement": "Маячок: вы у главного входа университета. Дверь прямо перед вами.",
+      "announcement_kk": "Маяк: сіз университеттің бас кіреберісіндесіз. Есік тура алдыңызда.",
+      "announcement_en": "Beacon: you are at the university main entrance. The door is right in front of you."
+    },
+    {
+      "ref": "demo-beacon-ku-tower",
+      "name": "DEMO BEACON C — боковой вход",
+      "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+      "major": 100,
+      "minor": 2,
+      "lon": 69.37125,
+      "lat": 53.283435,
+      "purpose": "entrance",
+      "zone": "ku-tower",
+      "entrance_ref": "demo-entrance-ku-tower",
+      "announcement": "Маячок: боковой вход корпуса-высотки.",
+      "announcement_kk": "Маяк: биік ғимараттың бүйір кіреберісі.",
+      "announcement_en": "Beacon: side entrance of the tower building."
+    },
+    {
+      "ref": "demo-beacon-crossing-temirbekova",
+      "name": "DEMO BEACON E — переход через Темирбекова",
+      "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+      "major": 200,
+      "minor": 1,
+      "lon": 69.37222,
+      "lat": 53.28237,
+      "purpose": "crossing",
+      "zone": "auelbekova-temirbekova",
+      "announcement": "Маячок: начало пешеходного перехода через улицу Темирбекова. Переход нерегулируемый.",
+      "announcement_kk": "Маяк: Темірбеков көшесі арқылы жаяу жүргінші өткелінің басы. Бағдаршам жоқ.",
+      "announcement_en": "Beacon: start of the crossing over Temirbekov street. No traffic lights."
+    },
+    {
+      "ref": "demo-beacon-stop-univermag",
+      "name": "DEMO BEACON D — остановка «Универмаг»",
+      "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+      "major": 300,
+      "minor": 1,
+      "lon": 69.3769255,
+      "lat": 53.2825673,
+      "purpose": "stop",
+      "zone": "stop-univermag",
+      "announcement": "Маячок: остановка «Универмаг».",
+      "announcement_kk": "Маяк: «Универмаг» аялдамасы.",
+      "announcement_en": "Beacon: Univermag bus stop."
+    },
+    {
+      "ref": "demo-beacon-stairs-park",
+      "name": "DEMO BEACON B — начало лестницы",
+      "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+      "major": 400,
+      "minor": 1,
+      "lon": 69.3745941,
+      "lat": 53.2876111,
+      "purpose": "stairs",
+      "zone": "park-stairs",
+      "announcement": "Маячок: впереди лестница вверх.",
+      "announcement_kk": "Маяк: алда жоғары баспалдақ.",
+      "announcement_en": "Beacon: stairs up ahead."
+    }
+  ],
+  "scenario": {
+    "title": "AQMOLA POWER: от остановки «Универмаг» до главного входа университета",
+    "start_points": [
+      {"id": "stop-univermag", "name": "Остановка «Универмаг» (ул. Ауельбекова)", "lon": 69.3769255, "lat": 53.2825673},
+      {"id": "satti", "name": "ТД «Satti» (ул. Дзержинского, 91А)", "lon": 69.3750599, "lat": 53.2832731},
+      {"id": "stop-temirbekova", "name": "Остановка «Темирбекова»", "lon": 69.3716572, "lat": 53.2797145},
+      {"id": "tsum", "name": "ЦУМ (ул. Абая, 82)", "lon": 69.3745354, "lat": 53.2836903}
+    ],
+    "default_start": "stop-univermag",
+    "default_destination_source_ref": "relation/7465181",
+    "voice_destination_example": "Отведи меня в университет",
+    "live_obstacle_ref": "demo-obstacle-live-auelbekova",
+    "live_obstacle_trigger_m": 18,
+    "ai_demo_after_arrival": true,
+    "simulated_speed_mps": 1.4
+  }
+}

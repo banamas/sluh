@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="%LANG_ISO_CODE%">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <!-- No maximum-scale: users must be able to zoom (system magnification / pinch). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>%WEB_TITLE%</title>
+    <meta name="description" content="SLUH — голосовая пешеходная навигация для незрячих и слабовидящих людей (пилот Кокшетау)." />
+    <meta name="theme-color" content="#0B0F14" />
+    <!-- Installable web app: iPhone Safari → «Поделиться» → «На экран Домой»; Android Chrome → «Установить приложение». -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="SLUH" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #0b0f14;
+      }
+      body {
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>Для работы SLUH нужен JavaScript.</noscript>
+    <div id="root"></div>
+    <script>
+      // Offline app shell. Service workers only run on https:// (or localhost).
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -6,17 +6,17 @@
 <style>
   @page { size: A4; margin: 0; }
   :root {
-    --bg: #0b0b0c; --card: #141416; --card2: #1b1a18;
-    --gold: #d4ad5f; --gold-l: #f1d79a; --gold-d: #9c7a3a;
-    --txt: #f2efe8; --muted: #b9b2a3; --line: rgba(212,173,95,.45);
-    --grad: linear-gradient(135deg, #f6e1a8 0%, #c9a052 38%, #8f6a2c 62%, #e7c77d 100%);
+    --bg: #0B0F14; --card: #151B23; --card2: #1E2630;
+    --gold: #FFC93C; --gold-l: #FFD666; --gold-d: #2E3A49;
+    --txt: #F4F6F8; --muted: #AEB9C6; --line: #2E3A49;
+    --grad: #FFC93C;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: var(--bg); }
-  body { font-family: "Segoe UI", "Poppins", Calibri, Arial, sans-serif; font-size: 12.6pt; line-height: 1.34; color: var(--txt); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Segoe UI", Roboto, Arial, sans-serif; font-size: 12.6pt; line-height: 1.34; color: var(--txt); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .page { width: 210mm; height: 297mm; padding: 11mm 12mm 9mm; position: relative; overflow: hidden; background: var(--bg); break-after: page; }
   .page:last-child { break-after: auto; }
-  .page::before { content: ""; position: absolute; inset: 0; background: radial-gradient(120mm 90mm at 85% 0%, rgba(212,173,95,.10), transparent 70%), radial-gradient(110mm 90mm at 0% 100%, rgba(212,173,95,.07), transparent 70%); pointer-events: none; }
+  .page::before { content: ""; position: absolute; inset: 0; background: radial-gradient(120mm 90mm at 85% 0%, rgba(255,201,60,.07), transparent 70%), radial-gradient(110mm 90mm at 0% 100%, rgba(124,194,255,.06), transparent 70%); pointer-events: none; }
 
   .gold { color: var(--gold); }
   b { color: var(--gold-l); font-weight: 600; }
@@ -24,19 +24,19 @@
   /* header */
   .head { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; align-items: start; position: relative; }
   .brand { display: flex; gap: 5mm; align-items: center; }
-  .brand svg { width: 31mm; height: 31mm; flex: none; filter: drop-shadow(0 0 4mm rgba(212,173,95,.35)); }
+  .brand svg { width: 31mm; height: 31mm; flex: none; border-radius: 7mm; }
   .brand h1 { margin: 0; font-size: 31pt; font-weight: 700; letter-spacing: .5pt; line-height: 1; }
   .brand .sub { margin-top: 2mm; font-size: 10pt; letter-spacing: 1.2pt; text-transform: uppercase; color: var(--muted); line-height: 1.35; }
   .brand .who { margin-top: 2mm; font-size: 10.5pt; color: var(--gold-l); }
   .summary h3 { margin: 0 0 1.6mm; }
 
-  /* section titles with dotted rule */
+  /* section titles with solid rule */
   h3 { font-size: 15pt; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: .6pt; margin: 0 0 2.2mm; display: flex; align-items: center; gap: 3mm; }
-  h3::before { content: ""; width: 9mm; border-top: 0.5mm dotted var(--gold); margin-left: -12mm; }
+  h3::before { content: ""; width: 9mm; border-top: 0.5mm solid var(--gold); margin-left: -12mm; }
   .col-r h3::before { display: none; }
   h3 .tail { font-size: 12.5pt; color: var(--txt); text-transform: none; letter-spacing: 0; font-weight: 600; margin-left: 1mm; }
   .sec { margin-top: 6.2mm; position: relative; }
-  .sec::before { content: ""; position: absolute; left: -12mm; right: -12mm; top: 3.6mm; border-top: 0.45mm dotted var(--line); z-index: 0; }
+  .sec::before { content: ""; position: absolute; left: -12mm; right: -12mm; top: 3.6mm; border-top: 0.45mm solid var(--line); z-index: 0; }
   .sec > * { position: relative; z-index: 1; }
   .sec h3 { background: var(--bg); display: inline-flex; padding-right: 3mm; }
   .sec h3::before { display: none; }
@@ -55,9 +55,9 @@
   /* gold pill cards */
   .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4mm; }
   .card { border: 0.35mm solid var(--line); border-radius: 3mm; overflow: hidden; background: var(--card); }
-  .card .cap { background: var(--grad); color: #1a1408; font-weight: 700; font-size: 11.6pt; padding: 1.8mm 2.4mm; border-radius: 3mm 3mm 0 0; text-align: center; }
+  .card .cap { background: var(--grad); color: #0B0F14; font-weight: 700; font-size: 11.6pt; padding: 1.8mm 2.4mm; border-radius: 3mm 3mm 0 0; text-align: center; }
   .card .bd { padding: 2.2mm 2.4mm 2.6mm; font-size: 10.8pt; line-height: 1.3; color: var(--txt); }
-  .bar { margin-top: 2.4mm; background: var(--grad); color: #1a1408; text-align: center; font-weight: 700; letter-spacing: 1pt; font-size: 11pt; padding: 1.8mm; border-radius: 1.6mm; }
+  .bar { margin-top: 2.4mm; background: var(--grad); color: #0B0F14; text-align: center; font-weight: 700; letter-spacing: 1pt; font-size: 11pt; padding: 1.8mm; border-radius: 1.6mm; }
 
   /* stat tiles */
   .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm; }
@@ -82,10 +82,10 @@
   .road::before { content: ""; position: absolute; left: 10%; right: 10%; top: 6.5mm; border-top: 0.5mm solid var(--gold-d); }
   .step { text-align: center; position: relative; padding: 0 1.2mm; }
   .step .c { width: 13mm; height: 13mm; border-radius: 50%; background: var(--grad); margin: 0 auto 2mm; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 1.2mm var(--bg); }
-  .step .c svg { width: 6.5mm; height: 6.5mm; stroke: #1a1408; fill: none; stroke-width: 1.9; }
+  .step .c svg { width: 6.5mm; height: 6.5mm; stroke: #0B0F14; fill: none; stroke-width: 1.9; }
   .step .w { color: var(--gold); font-weight: 700; font-size: 11.6pt; }
   .step .x { font-size: 10.4pt; line-height: 1.25; color: var(--txt); margin-top: .6mm; }
-  .step.done .w::after { content: " ✓"; }
+  .step.done .w::after { content: " ✓"; color: #3DDC97; } .step.done .c { background: #3DDC97; }
 
   /* donut */
   .donut { display: grid; grid-template-columns: 40mm 1fr; gap: 5mm; align-items: center; }
@@ -95,18 +95,18 @@
 
   /* team */
   .person { display: grid; grid-template-columns: 15mm 1fr; gap: 3.4mm; align-items: center; margin-bottom: 3mm; }
-  .ava { width: 15mm; height: 15mm; border-radius: 50%; background: var(--grad); color: #1a1408; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14pt; }
+  .ava { width: 15mm; height: 15mm; border-radius: 50%; background: var(--grad); color: #0B0F14; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14pt; }
   .person .nm { color: var(--gold); font-weight: 700; font-size: 13.4pt; }
   .person .rl { color: var(--txt); font-size: 11.4pt; }
 
-  .note { border: 0.35mm solid var(--line); border-radius: 2mm; padding: 2.4mm 3.2mm; background: var(--card); font-size: 11.2pt; }
+  .note { border: 0.35mm solid var(--line); border-left: 1.2mm solid #FFB547; border-radius: 2mm; padding: 2.4mm 3.2mm; background: var(--card); font-size: 11.2pt; }
 
   .links { display: grid; grid-template-columns: 1fr 1.45fr; gap: 2.4mm; margin-top: 3mm; }
   .links div { background: var(--card2); border-radius: 1.6mm; padding: 2mm 3mm; font-size: 10.6pt; }
   .links .k { color: var(--muted); font-size: 9pt; text-transform: uppercase; letter-spacing: 1pt; display: block; }
   .links a { color: var(--gold-l); text-decoration: none; font-weight: 600; white-space: nowrap; }
 
-  .src { position: absolute; left: 12mm; right: 12mm; bottom: 6.5mm; font-size: 8.4pt; line-height: 1.3; color: #8c8577; border-top: 0.3mm solid rgba(212,173,95,.3); padding-top: 1.4mm; }
+  .src { position: absolute; left: 12mm; right: 12mm; bottom: 6.5mm; font-size: 8.4pt; line-height: 1.3; color: #7F8B99; border-top: 0.3mm solid #2E3A49; padding-top: 1.4mm; }
 </style>
 </head>
 <body>
@@ -123,14 +123,7 @@
 <section class="page">
   <div class="head">
     <div class="brand">
-      <svg viewBox="0 0 120 120">
-        <circle cx="60" cy="60" r="57" fill="url(#g)"/>
-        <circle cx="60" cy="60" r="49" fill="#16120a"/>
-        <circle cx="60" cy="60" r="45" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-dasharray="2 3"/>
-        <circle cx="45" cy="60" r="7" fill="url(#g)"/>
-        <path d="M60 44 a20 20 0 0 1 0 32" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
-        <path d="M70 34 a32 32 0 0 1 0 52" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
-      </svg>
+      <svg viewBox="0 0 120 120"><rect x="2" y="2" width="116" height="116" rx="28" fill="#FFC93C"/><rect x="22" y="44" width="18" height="32" rx="9" fill="#0B0F14"/><rect x="51" y="22" width="18" height="76" rx="9" fill="#0B0F14"/><rect x="80" y="36" width="18" height="48" rx="9" fill="#0B0F14" opacity=".8"/></svg>
       <div>
         <h1>SLUH</h1>
         <div class="sub">Голосовая навигация<br>для незрячих и слабовидящих</div>
@@ -219,15 +212,15 @@
       <h3>Покрытие города</h3>
       <div class="donut">
         <svg viewBox="0 0 42 42" width="40mm" height="40mm">
-          <circle cx="21" cy="21" r="15.9" fill="none" stroke="#2a2723" stroke-width="7"/>
-          <circle cx="21" cy="21" r="15.9" fill="none" stroke="url(#g)" stroke-width="7" stroke-dasharray="48 52" stroke-dashoffset="25"/>
-          <circle cx="21" cy="21" r="15.9" fill="none" stroke="#f6e1a8" stroke-width="7" stroke-dasharray="1.8 98.2" stroke-dashoffset="25"/>
-          <text x="21" y="22.6" text-anchor="middle" font-family="Segoe UI" font-weight="700" font-size="7" fill="#d4ad5f">48%</text>
+          <circle cx="21" cy="21" r="15.9" fill="none" stroke="#1E2630" stroke-width="7"/>
+          <circle cx="21" cy="21" r="15.9" fill="none" stroke="#FFC93C" stroke-width="7" stroke-dasharray="48 52" stroke-dashoffset="25"/>
+          <circle cx="21" cy="21" r="15.9" fill="none" stroke="#3DDC97" stroke-width="7" stroke-dasharray="1.8 98.2" stroke-dashoffset="25"/>
+          <text x="21" y="22.6" text-anchor="middle" font-family="Segoe UI" font-weight="700" font-size="7" fill="#FFC93C">48%</text>
         </svg>
         <ul class="legend">
-          <li><i style="background:#f6e1a8"></i><span><b>4 км²</b> — пилотная зона в приложении</span></li>
-          <li><i style="background:#c9a052"></i><span><b>107 км²</b> — рассчитано (48 % города)</span></li>
-          <li><i style="background:#2a2723; border:0.3mm solid #6b6355"></i><span>Перспектива масштабирования</span></li>
+          <li><i style="background:#3DDC97"></i><span><b>4 км²</b> — пилотная зона в приложении</span></li>
+          <li><i style="background:#FFC93C"></i><span><b>107 км²</b> — рассчитано (48 % города)</span></li>
+          <li><i style="background:#1E2630; border:0.3mm solid #2E3A49"></i><span>Перспектива масштабирования</span></li>
         </ul>
       </div>
     </div>

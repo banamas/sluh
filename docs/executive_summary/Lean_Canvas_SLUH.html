@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>SLUH — Lean Canvas</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  :root { --navy: #16304f; --ink: #1b1f24; --muted: #5b6573; --amber: #e3a21a; --line: #c9d1dc; --soft: #f3f5f8; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: Cambria, "Times New Roman", serif; font-size: 8.9pt; line-height: 1.3; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 297mm; height: 210mm; padding: 0 11mm 8mm; position: relative; overflow: hidden; }
+  .hero { margin: 0 -11mm; padding: 6.5mm 11mm 5mm; background: var(--navy); color: #fff; display: flex; align-items: flex-end; justify-content: space-between; position: relative; }
+  .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1.8mm; height: 1.8mm; background: var(--amber); }
+  .kicker { font-family: "Segoe UI", Calibri, sans-serif; font-size: 7.4pt; letter-spacing: 2.2pt; text-transform: uppercase; color: #c9d6e6; }
+  .hero h1 { font-family: "Segoe UI", Calibri, sans-serif; font-weight: 700; font-size: 19pt; margin: 1mm 0 0; line-height: 1; letter-spacing: 0.6pt; }
+  .hero h1 span { color: var(--amber); }
+  .hero .right { text-align: right; font-family: "Segoe UI", Calibri, sans-serif; font-size: 8pt; color: #c9d6e6; line-height: 1.5; }
+  .hero .right b { color: #fff; font-weight: 600; }
+
+  .grid { display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 61mm 61mm 39mm; gap: 1.6mm; margin-top: 5.5mm; }
+  .b { background: #fff; border: 0.3mm solid var(--line); border-top: 0.9mm solid var(--navy); padding: 2.4mm 3mm; overflow: hidden; }
+  .b.key { border-top-color: var(--amber); background: #fffaf0; }
+  .b h2 { font-family: "Segoe UI", Calibri, sans-serif; font-size: 8.6pt; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 0.7pt; margin: 0 0 1.6mm; display: flex; gap: 1.6mm; align-items: baseline; }
+  .b h2 .no { color: var(--amber); }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li { position: relative; padding-left: 3.4mm; margin: 0 0 1mm; }
+  li::before { content: ""; position: absolute; left: 0.3mm; top: 1.55mm; width: 1.25mm; height: 1.25mm; background: var(--amber); }
+  .sub { margin-top: 1.6mm; padding-top: 1.4mm; border-top: 0.3mm dashed var(--line); font-style: italic; color: var(--muted); }
+  .sub b { color: var(--navy); font-style: normal; font-family: "Segoe UI", Calibri, sans-serif; font-size: 7.4pt; text-transform: uppercase; letter-spacing: 0.6pt; display: block; margin-bottom: 0.4mm; }
+  .uvp-main { font-size: 11pt; line-height: 1.32; color: var(--navy); font-weight: 600; margin: 1mm 0 2.5mm; }
+  .uvp-short { background: var(--navy); color: #fff; font-family: "Segoe UI", Calibri, sans-serif; font-weight: 600; font-size: 9.4pt; padding: 2mm 2.6mm; border-left: 1mm solid var(--amber); }
+
+  .problem  { grid-column: 1 / 3; grid-row: 1 / 3; }
+  .solution { grid-column: 3 / 5; grid-row: 1; }
+  .metrics  { grid-column: 3 / 5; grid-row: 2; }
+  .uvp      { grid-column: 5 / 7; grid-row: 1 / 3; }
+  .adv      { grid-column: 7 / 9; grid-row: 1; }
+  .channels { grid-column: 7 / 9; grid-row: 2; }
+  .segments { grid-column: 9 / 11; grid-row: 1 / 3; }
+  .costs    { grid-column: 1 / 6; grid-row: 3; }
+  .revenue  { grid-column: 6 / 11; grid-row: 3; }
+  .cols2 { columns: 2; column-gap: 5mm; }
+  .cols2 li { break-inside: avoid; }
+
+  .foot { position: absolute; left: 11mm; right: 11mm; bottom: 4.5mm; font-family: "Segoe UI", Calibri, sans-serif; font-size: 6.6pt; color: var(--muted); }
+</style>
+</head>
+<body>
+<section class="page">
+  <header class="hero">
+    <div>
+      <div class="kicker">Lean Canvas · Inclusion &amp; Accessibility</div>
+      <h1>SLUH<span>.</span> <span style="color:#fff;font-weight:400;font-size:12pt;letter-spacing:0">Sound-based Local Urban Help</span></h1>
+    </div>
+    <div class="right">Автор: <b>Бексеитов Алимхан</b><br>Пилотный город: <b>Кокшетау</b> · Декабрь 2026</div>
+  </header>
+
+  <div class="grid">
+    <div class="b problem"><h2><span class="no">1</span>Проблема</h2>
+      <ul>
+        <li>Массовые карты оптимизируют длину пути и не учитывают препятствия, ремонт и нерегулируемые переходы</li>
+        <li>Визуально-ориентированные инструкции не позволяют найти конкретный вход — ЦОН, поликлинику, учебный корпус</li>
+        <li>Мобильность незрячих ограничена заученными маршрутами или зависит от сопровождающего</li>
+        <li>В экстренной ситуации близкие не располагают сведениями о местонахождении человека</li>
+      </ul>
+      <div class="sub"><b>Существующие альтернативы</b>Google Maps и 2ГИС, BlindSquare, Lazarillo, Be My Eyes, сопровождающее лицо</div>
+    </div>
+
+    <div class="b solution"><h2><span class="no">4</span>Решение</h2>
+      <ul>
+        <li>Офлайн-голосовое управление на казахском, русском и английском</li>
+        <li>Маршрут с приоритетом безопасности, речевые и вибрационные подсказки</li>
+        <li>Подведение к конкретному входу с уточнением по BLE-маячкам</li>
+        <li>SOS и кабинет помощника — с согласия пользователя</li>
+      </ul>
+    </div>
+
+    <div class="b metrics"><h2><span class="no">8</span>Ключевые метрики</h2>
+      <ul>
+        <li>Активные пользователи в месяц</li>
+        <li>Доля маршрутов, завершённых у входа без посторонней помощи</li>
+        <li>Покрытие города: км² и доля территории</li>
+        <li>Число входов, оснащённых маячками</li>
+        <li>Число организаций-партнёров</li>
+      </ul>
+    </div>
+
+    <div class="b uvp key"><h2><span class="no">3</span>Уникальное ценностное предложение</h2>
+      <div class="uvp-main">Голосовой навигатор, который ведёт незрячего человека в обход препятствий до конкретной двери — даже без подключения к интернету.</div>
+      <div class="uvp-short">Кратко: доводит до двери, а не до адреса</div>
+      <div class="sub"><b>Принцип</b>Вспомогательное средство: дополняет трость, собаку-проводника и навыки ориентирования, а не заменяет их</div>
+    </div>
+
+    <div class="b adv"><h2><span class="no">9</span>Скрытое преимущество</h2>
+      <ul>
+        <li>Детальная пешеходная карта Кокшетау: переходы, светофоры, входы; 4 км² в работе, 107 км² рассчитано</li>
+        <li>Собственный маршрутизатор и офлайн-пакет 2 МБ</li>
+        <li>Казахский язык и локальные данные</li>
+      </ul>
+    </div>
+
+    <div class="b channels"><h2><span class="no">5</span>Каналы</h2>
+      <ul>
+        <li>Общества незрячих и реабилитационные центры</li>
+        <li>Вузы и ЦОНы — через установку маячков</li>
+        <li>Акиматы и программы «Доступная среда»</li>
+        <li>Близкие и волонтёры через кабинет помощника</li>
+        <li>Профильные конкурсы, СМИ, социальные сети</li>
+      </ul>
+    </div>
+
+    <div class="b segments"><h2><span class="no">2</span>Сегменты потребителей</h2>
+      <ul>
+        <li>Незрячие и слабовидящие: ≈89 тыс. человек с инвалидностью по зрению в РК</li>
+        <li>Люди старшего возраста со снижением зрения</li>
+        <li>Близкие и помощники</li>
+        <li>Плательщики: акиматы, вузы, ЦОНы, медицинские учреждения, ТЦ</li>
+      </ul>
+      <div class="sub"><b>Ранние последователи</b>Незрячие жители Кокшетау (≈850 человек, расчёт) и сообщество КУ им. Ш. Уалиханова</div>
+    </div>
+
+    <div class="b costs"><h2><span class="no">7</span>Структура издержек</h2>
+      <ul class="cols2">
+        <li>Облачная инфраструктура: сервер и база данных</li>
+        <li>BLE-маячки и их монтаж (61 место запланировано)</li>
+        <li>Полевая верификация данных о препятствиях</li>
+        <li>Публикация в магазинах приложений; Mac и Apple Developer для iOS</li>
+        <li>Полевые испытания с пользователями</li>
+        <li>Правовая экспертиза: защита персональных данных</li>
+      </ul>
+    </div>
+
+    <div class="b revenue key"><h2><span class="no">6</span>Источники дохода (предлагаемые)</h2>
+      <ul class="cols2">
+        <li>Бесплатно для незрячих пользователей и их близких</li>
+        <li>B2G: покрытие районов и аудит доступности маршрутов</li>
+        <li>B2B: маячки у входов и точная навигация «последних метров»</li>
+        <li>Гранты и благотворительные фонды инклюзивных проектов</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot">Нумерация блоков — рекомендуемый порядок заполнения Lean Canvas. Источники: Минтруда РК по данным «МК Казахстан» (05.11.2025) — ≈89 тыс. человек с инвалидностью по зрению; БНС РК — Кокшетау ≈196,4 тыс. жителей на 01.01.2025; ≈850 — расчёт по среднереспубликанской доле. Показатели карты — материалы проекта SLUH.</div>
+</section>
+</body>
+</html>

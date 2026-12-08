@@ -5,31 +5,38 @@
 <title>SLUH — Lean Canvas</title>
 <style>
   @page { size: A4 landscape; margin: 0; }
-  :root { --navy: #16304f; --ink: #111418; --muted: #3f4855; --amber: #e3a21a; --line: #c0c9d4; }
+  :root {
+    --bg: #0b0b0c; --card: #141416; --gold: #d4ad5f; --gold-l: #f1d79a;
+    --txt: #f2efe8; --muted: #b9b2a3; --line: rgba(212,173,95,.45);
+    --grad: linear-gradient(135deg, #f6e1a8 0%, #c9a052 38%, #8f6a2c 62%, #e7c77d 100%);
+  }
   * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 13pt; line-height: 1.22; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .page { width: 297mm; height: 210mm; padding: 0 7mm 6mm; position: relative; overflow: hidden; }
-  .hero { margin: 0 -7mm; padding: 4mm 7mm 3.4mm; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: space-between; position: relative; }
-  .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1.5mm; height: 1.5mm; background: var(--amber); }
-  .hero h1 { font-weight: 700; font-size: 22pt; margin: 0; line-height: 1; }
-  .hero h1 span { color: var(--amber); }
-  .hero h1 small { font-weight: 400; font-size: 14pt; color: #dfe7f1; margin-left: 2mm; }
-  .hero .right { text-align: right; font-size: 11.5pt; color: #cbd8e8; line-height: 1.35; }
-  .hero .right b { color: #fff; }
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 12.6pt; line-height: 1.24; color: var(--txt); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 297mm; height: 210mm; padding: 7mm 8mm 6mm; position: relative; overflow: hidden; background: var(--bg); }
+  .page::before { content: ""; position: absolute; inset: 0; background: radial-gradient(140mm 80mm at 90% 0%, rgba(212,173,95,.10), transparent 70%), radial-gradient(120mm 80mm at 0% 100%, rgba(212,173,95,.07), transparent 70%); }
+  .head { position: relative; display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 4mm; }
+  .brand svg { width: 16mm; height: 16mm; filter: drop-shadow(0 0 3mm rgba(212,173,95,.35)); }
+  .brand h1 { margin: 0; font-size: 24pt; line-height: 1; }
+  .brand h1 span { color: var(--gold); font-weight: 400; font-size: 15pt; margin-left: 2mm; letter-spacing: 1.5pt; text-transform: uppercase; }
+  .brand .sub { color: var(--muted); font-size: 10pt; letter-spacing: 1pt; text-transform: uppercase; margin-top: 1mm; }
+  .head .right { text-align: right; font-size: 11pt; color: var(--muted); line-height: 1.4; }
+  .head .right b { color: var(--gold-l); font-weight: 600; }
+  .rule { position: relative; border-top: 0.45mm dotted var(--line); margin: 3.4mm -8mm 3.4mm; }
 
-  .grid { display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 67mm 67mm 42mm; gap: 1.4mm; margin-top: 4mm; }
-  .b { background: #fff; border: 0.4mm solid var(--line); border-top: 1.2mm solid var(--navy); padding: 2mm 2.6mm; overflow: hidden; }
-  .b.key { border-top-color: var(--amber); background: #fff7e6; }
-  .b h2 { font-size: 12pt; font-weight: 700; color: var(--navy); text-transform: uppercase; margin: 0 0 1.6mm; line-height: 1.1; }
-  .b h2 .no { color: var(--amber); margin-right: 1.2mm; }
-  ul { margin: 0; padding: 0; list-style: none; }
-  li { position: relative; padding-left: 3.6mm; margin: 0 0 1.5mm; }
-  li::before { content: ""; position: absolute; left: 0.2mm; top: 2.1mm; width: 1.7mm; height: 1.7mm; background: var(--amber); }
-  .sub { margin-top: 2mm; padding-top: 1.4mm; border-top: 0.4mm dashed var(--line); color: var(--muted); font-size: 12pt; }
-  .sub b { color: var(--navy); display: block; font-size: 10.5pt; text-transform: uppercase; }
-  .uvp-main { font-family: Cambria, serif; font-size: 17pt; line-height: 1.25; color: var(--navy); font-weight: 700; margin: 1mm 0 3mm; }
-  .uvp-short { background: var(--navy); color: #fff; font-weight: 600; font-size: 13pt; padding: 2.2mm 2.6mm; border-left: 1.2mm solid var(--amber); }
+  .grid { position: relative; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 64mm 64mm 37mm; gap: 2mm; }
+  .b { background: var(--card); border: 0.35mm solid var(--line); border-radius: 2.4mm; padding: 2.4mm 3mm; overflow: hidden; }
+  .b h2 { margin: 0 0 2mm; font-size: 12pt; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: .4pt; line-height: 1.1; display: flex; gap: 1.8mm; align-items: center; }
+  .b h2 .no { width: 5.6mm; height: 5.6mm; border-radius: 50%; background: var(--grad); color: #1a1408; font-size: 9.5pt; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { position: relative; padding-left: 4mm; margin-bottom: 1.6mm; }
+  li::before { content: ""; position: absolute; left: .4mm; top: 2mm; width: 1.7mm; height: 1.7mm; border-radius: 50%; background: var(--gold); }
+  .sub2 { margin-top: 2mm; padding-top: 1.6mm; border-top: 0.35mm dotted var(--line); color: var(--muted); font-size: 11.4pt; }
+  .sub2 b { display: block; color: var(--gold-l); font-size: 9.6pt; text-transform: uppercase; letter-spacing: .6pt; }
+  .uvp { background: linear-gradient(180deg, #1d1a14, #141416); border-color: var(--gold); }
+  .uvp .big { font-size: 16.5pt; line-height: 1.26; font-weight: 700; color: var(--gold-l); margin: 1mm 0 3mm; }
+  .uvp .pill { background: var(--grad); color: #1a1408; font-weight: 700; font-size: 12pt; text-align: center; padding: 2.2mm; border-radius: 1.6mm; }
 
   .problem  { grid-column: 1 / 3; grid-row: 1 / 3; }
   .solution { grid-column: 3 / 5; grid-row: 1; }
@@ -42,25 +49,38 @@
   .revenue  { grid-column: 6 / 11; grid-row: 3; }
   .cols2 { columns: 2; column-gap: 5mm; }
   .cols2 li { break-inside: avoid; }
-  .foot { position: absolute; left: 7mm; right: 7mm; bottom: 2.4mm; font-size: 8.5pt; color: var(--muted); }
+  .foot { position: absolute; left: 8mm; right: 8mm; bottom: 2.6mm; font-size: 8.4pt; color: #8c8577; }
 </style>
 </head>
 <body>
 <section class="page">
-  <header class="hero">
-    <h1>SLUH<span>.</span><small>Lean Canvas</small></h1>
+  <div class="head">
+    <div class="brand">
+      <svg viewBox="0 0 120 120">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e1a8"/><stop offset=".4" stop-color="#c9a052"/><stop offset=".65" stop-color="#8f6a2c"/><stop offset="1" stop-color="#e7c77d"/></linearGradient></defs>
+        <circle cx="60" cy="60" r="57" fill="url(#g)"/><circle cx="60" cy="60" r="49" fill="#16120a"/>
+        <circle cx="45" cy="60" r="7" fill="url(#g)"/>
+        <path d="M60 44 a20 20 0 0 1 0 32" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+        <path d="M70 34 a32 32 0 0 1 0 52" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h1>SLUH<span>Lean Canvas</span></h1>
+        <div class="sub">Голосовая навигация для незрячих и слабовидящих</div>
+      </div>
+    </div>
     <div class="right">Автор: <b>Бексеитов Алимхан</b><br>Пилот: <b>Кокшетау</b> · 2026</div>
-  </header>
+  </div>
+  <div class="rule"></div>
 
   <div class="grid">
     <div class="b problem"><h2><span class="no">1</span>Проблема</h2>
       <ul>
-        <li>Карты не знают о препятствиях</li>
+        <li>Карты не учитывают препятствия</li>
         <li>Подсказки рассчитаны на зрячих — нужную дверь не найти</li>
-        <li>Незрячие ходят только знакомыми путями</li>
-        <li>При опасности близкие не знают, где человек</li>
+        <li>Незрячие передвигаются лишь знакомыми маршрутами</li>
+        <li>В опасной ситуации близкие не знают, где человек</li>
       </ul>
-      <div class="sub"><b>Альтернативы</b>Google Maps, 2ГИС, Be My Eyes, сопровождающий</div>
+      <div class="sub2"><b>Альтернативы</b>Google Maps, 2ГИС, Be My Eyes, сопровождающий</div>
     </div>
 
     <div class="b solution"><h2><span class="no">4</span>Решение</h2>
@@ -81,15 +101,15 @@
       </ul>
     </div>
 
-    <div class="b uvp key"><h2><span class="no">3</span>Ценностное предложение</h2>
-      <div class="uvp-main">Голосовой навигатор, который ведёт незрячего в обход препятствий до конкретной двери — даже без интернета</div>
-      <div class="uvp-short">До двери, а не до адреса</div>
+    <div class="b uvp"><h2><span class="no">3</span>Ценностное предложение</h2>
+      <div class="big">Голосовой навигатор, который ведёт незрячего человека в обход препятствий до конкретной двери — даже без интернета</div>
+      <div class="pill">До двери, а не до адреса</div>
     </div>
 
     <div class="b adv"><h2><span class="no">9</span>Преимущество</h2>
       <ul>
         <li>Детальная карта Кокшетау с входами</li>
-        <li>Свой маршрутизатор, офлайн</li>
+        <li>Собственный маршрутизатор, офлайн</li>
         <li>Казахский язык</li>
       </ul>
     </div>
@@ -99,7 +119,7 @@
         <li>Общества незрячих</li>
         <li>Вузы и ЦОНы</li>
         <li>Акиматы</li>
-        <li>Соцсети, СМИ</li>
+        <li>Соцсети и СМИ</li>
       </ul>
     </div>
 
@@ -108,9 +128,9 @@
         <li>Незрячие и слабовидящие: ≈89 тыс. в РК</li>
         <li>Пожилые люди</li>
         <li>Близкие и помощники</li>
-        <li>Платят: акиматы, вузы, ЦОНы</li>
+        <li>Плательщики: акиматы, вузы, ЦОНы</li>
       </ul>
-      <div class="sub"><b>Первые пользователи</b>Незрячие Кокшетау (≈850)</div>
+      <div class="sub2"><b>Первые пользователи</b>Незрячие жители Кокшетау (≈850)</div>
     </div>
 
     <div class="b costs"><h2><span class="no">7</span>Расходы</h2>
@@ -122,7 +142,7 @@
       </ul>
     </div>
 
-    <div class="b revenue key"><h2><span class="no">6</span>Доходы (предлагаемые)</h2>
+    <div class="b revenue"><h2><span class="no">6</span>Доходы (предлагаемые)</h2>
       <ul class="cols2">
         <li>Бесплатно для пользователей</li>
         <li>Акиматы: аудит доступности</li>
